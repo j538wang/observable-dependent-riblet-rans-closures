@@ -1,0 +1,301 @@
+{
+  "analytic": {
+    "hard_ramp_unit_stress": {
+      "K_n": 0.2142904179618308,
+      "K_g": 0.3011786572553443,
+      "critical_origin": 0.517405770955291,
+      "root_residual": 1.2490009027033011e-15
+    },
+    "hard_ramp_finite_height": {
+      "K_n": 0.20756433014980244,
+      "K_g": 0.2808919548228307,
+      "critical_origin": 0.5480186598470008,
+      "root_residual": -1.6653345369377348e-16
+    },
+    "soft_ramp_unit_stress": {
+      "K_n": 0.21426819152887663,
+      "K_g": 0.3011689058483624,
+      "critical_origin": 0.517431434481166,
+      "root_residual": 1.1657341758564144e-15
+    },
+    "soft_ramp_finite_height": {
+      "K_n": 0.2075423801565491,
+      "K_g": 0.2808823742477782,
+      "critical_origin": 0.5480470610817525,
+      "root_residual": 1.6653345369377348e-16
+    }
+  },
+  "SA_reference_critical_origin": 0.46310297219105706,
+  "VO_SA": {
+    "80": {
+      "cases": {
+        "triangular90": {
+          "shape_RMS": 0.002049406712994281,
+          "mean_near_at_common_crest_velocity": 0.0018171007103473214,
+          "mean_outer_at_common_crest_velocity": 0.0019933806082050166,
+          "exact_outer_match_RMS": 0.002056974107191129,
+          "near_mean_after_exact_outer_match": -0.0001762798978576952,
+          "shear_RMS": 0.0003103302038208364,
+          "crest_velocity_after_outer_match": 1.8897830416556574,
+          "max_SA_residual": 8.709422072428197e-13
+        },
+        "trapezoidal30": {
+          "shape_RMS": 0.0028549476684526696,
+          "mean_near_at_common_crest_velocity": 0.0007710878038414325,
+          "mean_outer_at_common_crest_velocity": 0.0008579709734687292,
+          "exact_outer_match_RMS": 0.0028562693981429377,
+          "near_mean_after_exact_outer_match": -8.688316962729675e-05,
+          "shear_RMS": 0.00044336825919977577,
+          "crest_velocity_after_outer_match": 1.203964436167427,
+          "max_SA_residual": 2.589872760694334e-13
+        }
+      },
+      "differential_shear_RMS": 0.0003947462410854404
+    },
+    "160": {
+      "cases": {
+        "triangular90": {
+          "shape_RMS": 0.0005463631132151474,
+          "mean_near_at_common_crest_velocity": 0.00044652326205564486,
+          "mean_outer_at_common_crest_velocity": 0.0004763325856414752,
+          "exact_outer_match_RMS": 0.0005471757005339261,
+          "near_mean_after_exact_outer_match": -2.980932358583033e-05,
+          "shear_RMS": 7.917842485693524e-05,
+          "crest_velocity_after_outer_match": 1.8882659936330937,
+          "max_SA_residual": 1.40540357129737e-13
+        },
+        "trapezoidal30": {
+          "shape_RMS": 0.00043596982096032053,
+          "mean_near_at_common_crest_velocity": 0.0001979153726055454,
+          "mean_outer_at_common_crest_velocity": 0.00021325976738105354,
+          "exact_outer_match_RMS": 0.0004362397680624734,
+          "near_mean_after_exact_outer_match": -1.5344394775508135e-05,
+          "shear_RMS": 6.814312393423856e-05,
+          "crest_velocity_after_outer_match": 1.2033197249613394,
+          "max_SA_residual": 1.1795009413617663e-12
+        }
+      },
+      "differential_shear_RMS": 5.689248174512529e-05
+    }
+  },
+  "upper_interval_holdout": {
+    "origin": 1.75,
+    "direct": [
+      0.41517269025994163,
+      -1.1683565483616827,
+      -1.6734911063154483,
+      0.07331400042607529
+    ],
+    "PCHIP": [
+      0.41509212448175303,
+      -1.1684098959558364,
+      -1.673478907401218,
+      0.07330520594341869
+    ],
+    "absolute_error": [
+      8.056577818860156e-05,
+      5.334759415376311e-05,
+      1.2198914230321378e-05,
+      8.794482656601654e-06
+    ],
+    "SA_residual": 1.605937605120289e-13
+  },
+  "decisions": {
+    "velocity_shear_matrix": {
+      "feasible/infeasible": {
+        "epsilon_n": 0.55,
+        "epsilon_tau": 0.057,
+        "decision": "infeasible",
+        "inner": [
+          0.9787536755075922,
+          1.016753675507592
+        ],
+        "outer": [
+          0.9767536755075922,
+          1.018753675507592
+        ],
+        "shear_status": "infeasible",
+        "assurance": "empirical_screen",
+        "slip": null,
+        "predicted_E_tau": 0.058974466139427105
+      },
+      "feasible/undetermined": {
+        "epsilon_n": 0.55,
+        "epsilon_tau": 0.059,
+        "decision": "undetermined",
+        "inner": [
+          0.9787536755075922,
+          1.016753675507592
+        ],
+        "outer": [
+          0.9767536755075922,
+          1.018753675507592
+        ],
+        "shear_status": "undetermined",
+        "assurance": "empirical_screen",
+        "slip": null,
+        "predicted_E_tau": 0.058974466139427105
+      },
+      "feasible/feasible": {
+        "epsilon_n": 0.55,
+        "epsilon_tau": 0.061,
+        "decision": "feasible",
+        "inner": [
+          0.9787536755075922,
+          1.016753675507592
+        ],
+        "outer": [
+          0.9767536755075922,
+          1.018753675507592
+        ],
+        "shear_status": "feasible",
+        "assurance": "empirical_screen",
+        "slip": 0.9977536755075922,
+        "predicted_E_tau": 0.058974466139427105
+      },
+      "infeasible/infeasible": {
+        "epsilon_n": 0.3,
+        "epsilon_tau": 0.057,
+        "decision": "infeasible",
+        "inner": null,
+        "outer": null,
+        "shear_status": "infeasible",
+        "assurance": "empirical_screen",
+        "slip": null,
+        "predicted_E_tau": 0.058974466139427105
+      },
+      "infeasible/undetermined": {
+        "epsilon_n": 0.3,
+        "epsilon_tau": 0.059,
+        "decision": "infeasible",
+        "inner": null,
+        "outer": null,
+        "shear_status": "undetermined",
+        "assurance": "empirical_screen",
+        "slip": null,
+        "predicted_E_tau": 0.058974466139427105
+      },
+      "infeasible/feasible": {
+        "epsilon_n": 0.3,
+        "epsilon_tau": 0.061,
+        "decision": "infeasible",
+        "inner": null,
+        "outer": null,
+        "shear_status": "feasible",
+        "assurance": "empirical_screen",
+        "slip": null,
+        "predicted_E_tau": 0.058974466139427105
+      },
+      "undetermined/infeasible": {
+        "epsilon_n": 0.5184316613187664,
+        "epsilon_tau": 0.057,
+        "decision": "infeasible",
+        "inner": null,
+        "outer": [
+          1.0164032712468631,
+          1.018753675507592
+        ],
+        "shear_status": "infeasible",
+        "assurance": "empirical_screen",
+        "slip": null,
+        "predicted_E_tau": 0.058974466139427105
+      },
+      "undetermined/undetermined": {
+        "epsilon_n": 0.5184316613187664,
+        "epsilon_tau": 0.059,
+        "decision": "undetermined",
+        "inner": null,
+        "outer": [
+          1.0164032712468631,
+          1.018753675507592
+        ],
+        "shear_status": "undetermined",
+        "assurance": "empirical_screen",
+        "slip": null,
+        "predicted_E_tau": 0.058974466139427105
+      },
+      "undetermined/feasible": {
+        "epsilon_n": 0.5184316613187664,
+        "epsilon_tau": 0.061,
+        "decision": "undetermined",
+        "inner": null,
+        "outer": [
+          1.0164032712468631,
+          1.018753675507592
+        ],
+        "shear_status": "feasible",
+        "assurance": "empirical_screen",
+        "slip": null,
+        "predicted_E_tau": 0.058974466139427105
+      }
+    },
+    "interval_edges": {
+      "zero_tolerances_and_singleton": {
+        "decision": "feasible",
+        "inner": [
+          0.0,
+          0.0
+        ],
+        "outer": [
+          0.0,
+          0.0
+        ],
+        "shear_status": "feasible",
+        "assurance": "empirical_screen",
+        "slip": 0.0,
+        "predicted_E_tau": 0.0
+      },
+      "incompatible_singleton": {
+        "decision": "infeasible",
+        "inner": null,
+        "outer": null,
+        "shear_status": "unused",
+        "assurance": "empirical_screen",
+        "slip": null,
+        "predicted_E_tau": 0.0
+      },
+      "negative_inner_radius": {
+        "decision": "undetermined",
+        "inner": null,
+        "outer": [
+          0.0,
+          0.0
+        ],
+        "shear_status": "unused",
+        "assurance": "empirical_screen",
+        "slip": null,
+        "predicted_E_tau": 0.0
+      },
+      "exact_near_and_shear_limit": {
+        "decision": "feasible",
+        "inner": [
+          0.0,
+          0.0
+        ],
+        "outer": [
+          0.0,
+          0.0
+        ],
+        "shear_status": "feasible",
+        "assurance": "empirical_screen",
+        "slip": 0.0,
+        "predicted_E_tau": 0.125
+      },
+      "exact_outer_and_near_endpoint": {
+        "decision": "feasible",
+        "inner": [
+          0.25,
+          0.25
+        ],
+        "outer": [
+          0.25,
+          0.25
+        ],
+        "shear_status": "unused",
+        "assurance": "empirical_screen",
+        "slip": 0.25,
+        "predicted_E_tau": 0.0
+      }
+    }
+  }
+}

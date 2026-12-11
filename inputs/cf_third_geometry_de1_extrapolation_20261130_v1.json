@@ -1,0 +1,69 @@
+{
+  "schema": "cf_third_geometry_de1_extrapolation_20261130_v1",
+  "scope": "PROSPECTIVE_MODEL_ONLY_GEOMETRY_EXTRAPOLATION",
+  "geometry": {
+    "name": "ideal_symmetric_straight_triangular75",
+    "tip_angle_degrees": 75.0,
+    "period_plus": 15.0,
+    "depth_over_period": "0.5*cot(tip_angle/2)",
+    "groove_area_over_period_squared": "0.5*depth_over_period",
+    "selection": "Use the midpoint between the existing 60 and 90 degree implementation angles to give an untested symmetric profile at the precedent period; geometry and small-size criterion alone select the case.",
+    "maximum_groove_length_plus": 10.7,
+    "cell_grids": [80, 160],
+    "cell_height_periods": 3.0,
+    "production_coefficient_grid": 160,
+    "order": 2,
+    "origin_fit_height_plus": 5.0,
+    "origin_fit_points": 161,
+    "mode": {"wavelength_plus": 50.0, "height_plus": 12.0, "amplitude_ratio": 1.4, "phase_over_pi": 0.31},
+    "maximum_origin_fit_residual": 0.35,
+    "maximum_origin_grid_change_plus": 0.05,
+    "maximum_pressure_offset_grid_change_plus": 0.01
+  },
+  "channel": {
+    "height_plus": 400.0,
+    "nu_plus": 1.0,
+    "driving_force_plus": 0.0025,
+    "reference_friction_velocity_plus": 1.0,
+    "grids": [80, 160],
+    "last_to_first_cell_width": 40.0,
+    "arms": ["smooth", "E1", "D"],
+    "E1": "Mean slip s*h1-lT with common second-order pressure offset and native SA with zero wall nuTilda.",
+    "D": "Mean slip s*h1 with common second-order pressure offset and SA Robin nuTilda(0)=lT*nuTilda_y(0), d=y+lT.",
+    "pressure_offset": "s^2*h2_px*(-G)/nu for D and E1 once; smooth uses zero offset.",
+    "SA_coefficients_source": "inputs/cf_non_eq_320_coupled_fv_root_candidate_20261022_v1.json",
+    "SA_ft2": false,
+    "midplane": "Zero velocity and SA normal gradients.",
+    "seed": {
+      "purpose": "Startup only, no coefficient fit or observable read",
+      "path": "results/cf_kit_net_slip_discriminant_v1/full80/cases/tri_60_straight_lg10_E1_pressure_aware_net_80/175000/nuTilda",
+      "cells": 80,
+      "molecular_nu": 0.0025
+    }
+  },
+  "observables": {
+    "outer": "Arithmetic mean of U_smooth-U_arm at integer common-crest y+ in [100,150]; no fitted translation or extrapolation.",
+    "shear": "Integral of positive modelled turbulent shear nu_t*U_y over [5,30) in common friction units, unit-spacing trapezoids with y+=30 as endpoint. Use quadratic cell-centre gradient with linear interpolation. Save also y+=10.",
+    "numerical_half_width": "Half absolute per-arm difference between 80 and 160 points. Steady root qualification replaces a time-window term; no Richardson/continuum uncertainty claim.",
+    "outer_match": "Fine |D-E1| <= 2*(half_width_D+half_width_E1). Separately report the 0.02 wall-unit practical tolerance.",
+    "shear_resolution": "Fine |D-E1| > 2*(half_width_D+half_width_E1) and contrasts have the same nonzero sign on both grids.",
+    "replay_absolute_tolerance": 1e-10
+  },
+  "caps_and_numerical_gates": {
+    "threads": 1,
+    "cell_stage_wall_seconds": 180,
+    "maximum_seconds_per_sa_arm": 20,
+    "sa_stage_wall_seconds": 135,
+    "max_assembly_calls_per_arm": 400,
+    "root_xtol": 1e-10,
+    "max_abs_volume_normalized_SA_residual": 1e-8,
+    "max_absolute_momentum_face_defect": 1e-12,
+    "minimum_midplane_nuTilda_plus": 10.0
+  },
+  "protected_results": {
+    "results/cf_kit_net_slip_discriminant_v1/analysis_v1.json": {"key": "original_D_joint_accuracy", "value": "FAIL_MODEL_DNS_0P2_RETAINED"},
+    "results/cf_ebc_native_inner_coupling_v1/attempt_1/audit.json": {"key": "status", "value": "FAIL_RETAINED_NATIVE_INNER_OR_ORIGINAL_GATES"}
+  },
+  "on_failure": "Retain the outcome and partial evidence. No selection of another geometry or mode, threshold change, or automatic extension.",
+  "release": {"large_DNS": false, "finite_window": false, "spatial_SA_SST": false, "physical_D_over_E1": "NOT_ESTABLISHED"}
+}

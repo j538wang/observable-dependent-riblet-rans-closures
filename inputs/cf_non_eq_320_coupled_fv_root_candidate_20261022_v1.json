@@ -1,0 +1,23 @@
+{
+  "schema": "cf_non_eq_320_coupled_fv_root_candidate_v1",
+  "status": "AUTHORIZED_LOCAL_BOUNDED_DISCRETE_ROOT_DIAGNOSTIC_ONLY",
+  "source_result": "work/cf_non_eq_320_paired_steady_rate_screen_20261022_v1/execution_result.json",
+  "source_result_sha256": "143a402e413f635793540adb68563177c129ce89d0dca9c53a8c2fc37650cb0d",
+  "source_case_root": "work/cf_non_eq_320_paired_steady_rate_screen_20261022_v1",
+  "source_time": "6.251",
+  "arms": ["D", "E1"],
+  "cells": 320,
+  "nu": 0.0025,
+  "specific_streamwise_source": 1.0,
+  "sa_coefficients": {"sigmaNut": 0.66666, "kappa": 0.41, "Cb1": 0.1355, "Cb2": 0.622, "Cw2": 0.3, "Cw3": 2.0, "Cv1": 7.1, "Cs": 0.3},
+  "root_method": "scipy.optimize.least_squares_trust_region_reflective",
+  "jacobian_sparsity_band": 2,
+  "max_function_evaluations_per_arm": 40,
+  "max_wall_seconds_per_arm": 60,
+  "positive_nuTilda_bounds": [1e-12, 0.5],
+  "solver_tolerances": {"ftol": 1e-12, "xtol": 1e-12, "gtol": 1e-12},
+  "candidate_gates": {"max_scaled_cell_residual": 1e-8, "max_relative_l1_term_residual": 1e-6},
+  "output_limit_bytes": 200000,
+  "interpretation_limit": "The root is only a one-dimensional discrete model candidate. It does not retrospectively pass the failed OpenFOAM D/E1 controls, qualify a stationary continuation, or show non-equilibrium/physical predictive advantage.",
+  "stop_rule": "No automatic OpenFOAM restart, pressure history, long continuation or DNS. Keep failed 500-iteration screens and all earlier negative evidence."
+}

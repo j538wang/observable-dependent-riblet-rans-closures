@@ -1,0 +1,5553 @@
+{
+  "nodes": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1,
+    1.25,
+    1.5,
+    2
+  ],
+  "Emin_mn_mo_shear": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.06380653323601959,
+      -0.16040650294193212,
+      -0.23862211746903128,
+      0.010589820867495782
+    ],
+    [
+      0.12618703522218191,
+      -0.32303331456755296,
+      -0.47740965468782776,
+      0.021161109610950107
+    ],
+    [
+      0.18709235242870104,
+      -0.48785711233649165,
+      -0.716358624863924,
+      0.0317025324253872
+    ],
+    [
+      0.24647862779405197,
+      -0.654847136393814,
+      -0.9554604847378682,
+      0.042201912267191374
+    ],
+    [
+      0.3043077348263434,
+      -0.8239633193005332,
+      -1.1947002938853097,
+      0.05264624817234399
+    ],
+    [
+      0.360547641273575,
+      -0.9951544727975926,
+      -1.4340548915804097,
+      0.06302176544941446
+    ],
+    [
+      0.4681637892771124,
+      -1.343490992516309,
+      -1.912964018593231,
+      0.0835079215538968
+    ]
+  ],
+  "prediction_error": {
+    "small_origin": {
+      "max_E_min": 0.023040956058596018,
+      "max_g": 0.03202398096824588,
+      "max_bnear": 0.03451485151272382,
+      "max_bouter": 0.002490870544477941,
+      "max_bopt": 0.002490870544477941,
+      "max_shear": 0.0004562236656935406,
+      "original_decision_mismatches": 1,
+      "max_original_endpoint_error": 0.005070393206335844,
+      "max_original_left_endpoint_error": 0.005070393206335844,
+      "max_original_right_endpoint_error": 0.0019480721597334716,
+      "boundary_mismatches": 100,
+      "boundary_cases": 206
+    },
+    "linear": {
+      "max_E_min": 0.00019102984570396053,
+      "max_g": 0.0002317295294131938,
+      "max_bnear": 0.0002486576016844655,
+      "max_bouter": 1.6928072271271688e-05,
+      "max_bopt": 1.6928072271271688e-05,
+      "max_shear": 9.104722549391209e-06,
+      "original_decision_mismatches": 0,
+      "max_original_endpoint_error": 0.00034352837990675456,
+      "max_original_left_endpoint_error": 0.00034352837990675456,
+      "max_original_right_endpoint_error": 1.6928072271271688e-05,
+      "boundary_mismatches": 45,
+      "boundary_cases": 206
+    },
+    "PCHIP": {
+      "max_E_min": 4.2541633118564626e-05,
+      "max_g": 4.396321710475881e-05,
+      "max_bnear": 4.3958727841131306e-05,
+      "max_bouter": 3.155733272475203e-07,
+      "max_bopt": 3.155733272475203e-07,
+      "max_shear": 2.686192461576198e-06,
+      "original_decision_mismatches": 0,
+      "max_original_endpoint_error": 3.155733272475203e-07,
+      "max_original_left_endpoint_error": 3.155733272475203e-07,
+      "max_original_right_endpoint_error": 3.155733272475203e-07,
+      "boundary_mismatches": 18,
+      "boundary_cases": 206
+    }
+  },
+  "envelopes": {
+    "infeasible": 54,
+    "feasible": 38,
+    "undetermined": 114,
+    "contradictions": 0
+  },
+  "heldout": {
+    "T75 s+=2.5": {
+      "reference": [
+        0.052989057363276776,
+        0.2568895281530047,
+        0.19191023120059367,
+        0.008778938061317763
+      ],
+      "methods": {
+        "small_origin": [
+          0.053465830999239204,
+          0.25765694798423233,
+          0.19196746327929873,
+          0.008782655342432706
+        ],
+        "linear": [
+          0.05288937075290659,
+          0.2567315303038195,
+          0.19189844150257881,
+          0.00877792498138222
+        ],
+        "PCHIP": [
+          0.052991440298942705,
+          0.2568880791443967,
+          0.19191016832877303,
+          0.008779240079718968
+        ]
+      },
+      "boundary": [
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.0780340085886201,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.0799840085886201,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.1955383457129474,
+            0.19791016832877303
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.19673022955736866,
+              0.19689844150257882
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.0800340085886201,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.1954720942885173,
+            0.19791016832877303
+          ],
+          "direct": [
+            0.1969095120600202,
+            0.19691023120059367
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.196663593830815,
+              0.19689844150257882
+            ],
+            "PCHIP": [
+              0.19691016832877303,
+              0.19691016832877303
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.0800840085886201,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.19540587410055996,
+            0.19791016832877303
+          ],
+          "direct": [
+            0.19684281107893362,
+            0.19691023120059367
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.19659699037056846,
+              0.19689844150257882
+            ],
+            "PCHIP": [
+              0.19684346500902428,
+              0.19691016832877303
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.0820340085886201,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "feasible",
+          "in": [
+            0.19569286727191856,
+            0.19591016832877303
+          ],
+          "out": [
+            0.1928466066008375,
+            0.19791016832877303
+          ],
+          "direct": [
+            0.19426574381455097,
+            0.19691023120059367
+          ],
+          "predicted": {
+            "small_origin": [
+              0.19543971981808378,
+              0.19696746327929873
+            ],
+            "linear": [
+              0.19402353219768168,
+              0.19689844150257882
+            ],
+            "PCHIP": [
+              0.19426631120255888,
+              0.19691016832877303
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.0780340085886201,
+          "slip_box": [
+            0.19491016832877303,
+            0.19991016832877304
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.0799840085886201,
+          "slip_box": [
+            0.19491016832877303,
+            0.19991016832877304
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.1955383457129474,
+            0.19791016832877303
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.19673022955736866,
+              0.19689844150257882
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.0800340085886201,
+          "slip_box": [
+            0.19491016832877303,
+            0.19991016832877304
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.1954720942885173,
+            0.19791016832877303
+          ],
+          "direct": [
+            0.1969095120600202,
+            0.19691023120059367
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.196663593830815,
+              0.19689844150257882
+            ],
+            "PCHIP": [
+              0.19691016832877303,
+              0.19691016832877303
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.0800840085886201,
+          "slip_box": [
+            0.19491016832877303,
+            0.19991016832877304
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.19540587410055996,
+            0.19791016832877303
+          ],
+          "direct": [
+            0.19684281107893362,
+            0.19691023120059367
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.19659699037056846,
+              0.19689844150257882
+            ],
+            "PCHIP": [
+              0.19684346500902428,
+              0.19691016832877303
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.0820340085886201,
+          "slip_box": [
+            0.19491016832877303,
+            0.19991016832877304
+          ],
+          "state": "feasible",
+          "in": [
+            0.19569286727191856,
+            0.19591016832877303
+          ],
+          "out": [
+            0.19491016832877303,
+            0.19791016832877303
+          ],
+          "direct": [
+            0.19491016832877303,
+            0.19691023120059367
+          ],
+          "predicted": {
+            "small_origin": [
+              0.19543971981808378,
+              0.19696746327929873
+            ],
+            "linear": [
+              0.19491016832877303,
+              0.19689844150257882
+            ],
+            "PCHIP": [
+              0.19491016832877303,
+              0.19691016832877303
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.55,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.06750615229096348,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.06945615229096348,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.21040395239222034,
+            0.21291016832877302
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.21171074007944538,
+              0.2118984415025788
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.06950615229096348,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.21032763685465217,
+            0.21291016832877302
+          ],
+          "direct": [
+            0.21190880999459852,
+            0.21191023120059366
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.2116336404678616,
+              0.2118984415025788
+            ],
+            "PCHIP": [
+              0.21191016832877302,
+              0.21191016832877302
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.06955615229096347,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.21025139415450905,
+            0.21291016832877302
+          ],
+          "direct": [
+            0.21183158633055715,
+            0.21191023120059366
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.21155661710096663,
+              0.2118984415025788
+            ],
+            "PCHIP": [
+              0.2118329398529985,
+              0.21191016832877302
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.07150615229096348,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "feasible",
+          "in": [
+            0.2104349904124384,
+            0.21091016832877302
+          ],
+          "out": [
+            0.20733111763730697,
+            0.21291016832877302
+          ],
+          "direct": [
+            0.20887609654048794,
+            0.21191023120059366
+          ],
+          "predicted": {
+            "small_origin": [
+              0.21017500688006882,
+              0.21196746327929872
+            ],
+            "linear": [
+              0.20860831057757873,
+              0.2118984415025788
+            ],
+            "PCHIP": [
+              0.20887727754202756,
+              0.21191016832877302
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.07581115000994121,
+          "slip_box": [
+            0.19491016832877303,
+            0.19991016832877304
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.07776115000994122,
+          "slip_box": [
+            0.19491016832877303,
+            0.19991016832877304
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.19851696144384015,
+            0.19991016832877304
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.1997270487937648,
+              0.19991016832877304
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.07781115000994121,
+          "slip_box": [
+            0.19491016832877303,
+            0.19991016832877304
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.19844920936780633,
+            0.19991016832877304
+          ],
+          "direct": [
+            0.19990940121719541,
+            0.19991016832877304
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.19965886147511339,
+              0.19991016832877304
+            ],
+            "PCHIP": [
+              0.19991016832877304,
+              0.19991016832877304
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.0778611500099412,
+          "slip_box": [
+            0.19491016832877303,
+            0.19991016832877304
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.19838149364140323,
+            0.19991016832877304
+          ],
+          "direct": [
+            0.19984114096614436,
+            0.19991016832877304
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.19959071177422408,
+              0.19991016832877304
+            ],
+            "PCHIP": [
+              0.19984190542595914,
+              0.19991016832877304
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.07981115000994121,
+          "slip_box": [
+            0.19491016832877303,
+            0.19991016832877304
+          ],
+          "state": "feasible",
+          "in": [
+            0.19865560932712514,
+            0.19991016832877304
+          ],
+          "out": [
+            0.19576763036653183,
+            0.19991016832877304
+          ],
+          "direct": [
+            0.1972072069375836,
+            0.19991016832877304
+          ],
+          "predicted": {
+            "small_origin": [
+              0.1984013610622371,
+              0.19991016832877304
+            ],
+            "linear": [
+              0.19696085080901263,
+              0.19991016832877304
+            ],
+            "PCHIP": [
+              0.1972078737078122,
+              0.19991016832877304
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.55,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.0509914402989427,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.0529414402989427,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.2490000608322079,
+            0.26477609745658554
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.2543840716166211,
+              0.25907898899101794
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.052991440298942705,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.2486257489192594,
+            0.26515040936953405
+          ],
+          "direct": [
+            0.2563869898880214,
+            0.257392066417988
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.2534440987352545,
+              0.26001896187238455
+            ],
+            "PCHIP": [
+              0.2568880791443967,
+              0.2568880791443967
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.053041440298942706,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.24826947793887105,
+            0.26550668034992236
+          ],
+          "direct": [
+            0.25453279551274477,
+            0.2592462607932646
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.2527179470733517,
+              0.2607451135342873
+            ],
+            "PCHIP": [
+              0.2545855492249615,
+              0.2591906090638319
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.054991440298942706,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "feasible",
+          "in": [
+            0.2451317348053304,
+            0.268644423483463
+          ],
+          "out": [
+            0.23949578822778855,
+            0.27428037006100486
+          ],
+          "direct": [
+            0.24218516465424883,
+            0.27159389165176057
+          ],
+          "predicted": {
+            "small_origin": [
+              0.24479368938802226,
+              0.2705202065804424
+            ],
+            "linear": [
+              0.24167254735297689,
+              0.27179051325466214
+            ],
+            "PCHIP": [
+              0.24219230556163587,
+              0.2715838527271575
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.07581115000994121,
+          "slip_box": [
+            0.19491016832877303,
+            0.19991016832877304
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.07776115000994122,
+          "slip_box": [
+            0.19491016832877303,
+            0.19991016832877304
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.19851696144384015,
+            0.19991016832877304
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.1997270487937648,
+              0.19991016832877304
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.07781115000994121,
+          "slip_box": [
+            0.19491016832877303,
+            0.19991016832877304
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.19844920936780633,
+            0.19991016832877304
+          ],
+          "direct": [
+            0.19990940121719541,
+            0.19991016832877304
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.19965886147511339,
+              0.19991016832877304
+            ],
+            "PCHIP": [
+              0.19991016832877304,
+              0.19991016832877304
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.0778611500099412,
+          "slip_box": [
+            0.19491016832877303,
+            0.19991016832877304
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.19838149364140323,
+            0.19991016832877304
+          ],
+          "direct": [
+            0.19984114096614436,
+            0.19991016832877304
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.19959071177422408,
+              0.19991016832877304
+            ],
+            "PCHIP": [
+              0.19984190542595914,
+              0.19991016832877304
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.07981115000994121,
+          "slip_box": [
+            0.19491016832877303,
+            0.19991016832877304
+          ],
+          "state": "feasible",
+          "in": [
+            0.19865560932712514,
+            0.19991016832877304
+          ],
+          "out": [
+            0.19576763036653183,
+            0.19991016832877304
+          ],
+          "direct": [
+            0.1972072069375836,
+            0.19991016832877304
+          ],
+          "predicted": {
+            "small_origin": [
+              0.1984013610622371,
+              0.19991016832877304
+            ],
+            "linear": [
+              0.19696085080901263,
+              0.19991016832877304
+            ],
+            "PCHIP": [
+              0.1972078737078122,
+              0.19991016832877304
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.24074277494022014,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.24269277494022015,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.018939916662543133,
+            0.02
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.01987187255361092,
+              0.02
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.24274277494022015,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.018888704712688748,
+            0.02
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.019820641472090283,
+              0.02
+            ],
+            "PCHIP": [
+              0.01999999999999999,
+              0.02
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.24279277494022014,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.018837493280292744,
+            0.02
+          ],
+          "direct": [
+            0.01994968059054053,
+            0.02
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.019769410916492147,
+              0.02
+            ],
+            "PCHIP": [
+              0.0199487645125358,
+              0.02
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.24474277494022015,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "feasible",
+          "in": [
+            0.01906242788351581,
+            0.02
+          ],
+          "out": [
+            0.016840647489543364,
+            0.02
+          ],
+          "direct": [
+            0.017951909337568656,
+            0.02
+          ],
+          "predicted": {
+            "small_origin": [
+              0.018825562272471147,
+              0.02
+            ],
+            "linear": [
+              0.017771825862252955,
+              0.02
+            ],
+            "PCHIP": [
+              0.01795098880369042,
+              0.02
+            ]
+          }
+        }
+      ]
+    },
+    "T75 s+=5": {
+      "reference": [
+        0.1089853529514887,
+        0.5017998006028523,
+        0.3683982268877297,
+        0.018223776939071182
+      ],
+      "methods": {
+        "small_origin": [
+          0.11106624038049788,
+          0.5051033997420025,
+          0.3686445817950221,
+          0.01824448421002893
+        ],
+        "linear": [
+          0.10883928347221808,
+          0.5015781503940444,
+          0.36838178348047146,
+          0.018221279263972243
+        ],
+        "PCHIP": [
+          0.10898681852213789,
+          0.5017986911211032,
+          0.36839809693808745,
+          0.018223963408298016
+        ]
+      },
+      "boundary": [
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.16641864266799242,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.16836864266799242,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.3720407397518505,
+            0.37439809693808745
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.37311800012511365,
+              0.37338178348047146
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.16841864266799242,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.37197536479751525,
+            0.37439809693808745
+          ],
+          "direct": [
+            0.3733979624533603,
+            0.3733982268877297
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.3730524736933047,
+              0.37338178348047146
+            ],
+            "PCHIP": [
+              0.37339809693808745,
+              0.37339809693808745
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.1684686426679924,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.3719100036060988,
+            0.37439809693808745
+          ],
+          "direct": [
+            0.3733323868185189,
+            0.3733982268877297
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.37298696121045427,
+              0.37338178348047146
+            ],
+            "PCHIP": [
+              0.3733325206682626,
+              0.37339809693808745
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.17041864266799242,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "feasible",
+          "in": [
+            0.37220332237204945,
+            0.37239809693808745
+          ],
+          "out": [
+            0.3693714337665285,
+            0.37439809693808745
+          ],
+          "direct": [
+            0.37078565399707425,
+            0.3733982268877297
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.37044263216174,
+              0.37338178348047146
+            ],
+            "PCHIP": [
+              0.37078576367795557,
+              0.37339809693808745
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.16641864266799242,
+          "slip_box": [
+            0.37139809693808745,
+            0.37639809693808746
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.16836864266799242,
+          "slip_box": [
+            0.37139809693808745,
+            0.37639809693808746
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.3720407397518505,
+            0.37439809693808745
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.37311800012511365,
+              0.37338178348047146
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.16841864266799242,
+          "slip_box": [
+            0.37139809693808745,
+            0.37639809693808746
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.37197536479751525,
+            0.37439809693808745
+          ],
+          "direct": [
+            0.3733979624533603,
+            0.3733982268877297
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.3730524736933047,
+              0.37338178348047146
+            ],
+            "PCHIP": [
+              0.37339809693808745,
+              0.37339809693808745
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.1684686426679924,
+          "slip_box": [
+            0.37139809693808745,
+            0.37639809693808746
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.3719100036060988,
+            0.37439809693808745
+          ],
+          "direct": [
+            0.3733323868185189,
+            0.3733982268877297
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.37298696121045427,
+              0.37338178348047146
+            ],
+            "PCHIP": [
+              0.3733325206682626,
+              0.37339809693808745
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.17041864266799242,
+          "slip_box": [
+            0.37139809693808745,
+            0.37639809693808746
+          ],
+          "state": "feasible",
+          "in": [
+            0.37220332237204945,
+            0.37239809693808745
+          ],
+          "out": [
+            0.37139809693808745,
+            0.37439809693808745
+          ],
+          "direct": [
+            0.37139809693808745,
+            0.3733982268877297
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.37139809693808745,
+              0.37338178348047146
+            ],
+            "PCHIP": [
+              0.37139809693808745,
+              0.37339809693808745
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.55,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.1552826162442577,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.15723261624425772,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.38698873629307096,
+            0.38939809693808747
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.3881052197706214,
+              0.3883817834804715
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.1572826162442577,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.3869196694376379,
+            0.38939809693808747
+          ],
+          "direct": [
+            0.38839779791031664,
+            0.38839822688772974
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.38803594790575113,
+              0.3883817834804715
+            ],
+            "PCHIP": [
+              0.38839809693808747,
+              0.38839809693808747
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.1573326162442577,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.3868506225055818,
+            0.38939809693808747
+          ],
+          "direct": [
+            0.3883284607134235,
+            0.38839822688772974
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.3879666962729171,
+              0.3883817834804715
+            ],
+            "PCHIP": [
+              0.3883287588805072,
+              0.38839809693808747
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.1592826162442577,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "feasible",
+          "in": [
+            0.3871112310940289,
+            0.38739809693808747
+          ],
+          "out": [
+            0.38417295620569014,
+            0.38939809693808747
+          ],
+          "direct": [
+            0.38563980456439295,
+            0.38839822688772974
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.38528127936618906,
+              0.3883817834804715
+            ],
+            "PCHIP": [
+              0.38564007014944196,
+              0.38839809693808747
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.16414281697693348,
+          "slip_box": [
+            0.37139809693808745,
+            0.37639809693808746
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.16609281697693348,
+          "slip_box": [
+            0.37139809693808745,
+            0.37639809693808746
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.3750313103807942,
+            0.37639809693808746
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.3761156690516635,
+              0.37639809693808746
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.16614281697693348,
+          "slip_box": [
+            0.37139809693808745,
+            0.37639809693808746
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.37496528601746815,
+            0.37639809693808746
+          ],
+          "direct": [
+            0.37639793269383653,
+            0.37639809693808746
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.37604948432017515,
+              0.37639809693808746
+            ],
+            "PCHIP": [
+              0.37639809693808746,
+              0.37639809693808746
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.16619281697693347,
+          "slip_box": [
+            0.37139809693808745,
+            0.37639809693808746
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.3748992764216169,
+            0.37639809693808746
+          ],
+          "direct": [
+            0.3763316960632207,
+            0.37639809693808746
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.3759833145607878,
+              0.37639809693808746
+            ],
+            "PCHIP": [
+              0.37633185963504434,
+              0.37639809693808746
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.16814281697693348,
+          "slip_box": [
+            0.37139809693808745,
+            0.37639809693808746
+          ],
+          "state": "feasible",
+          "in": [
+            0.3751873927543873,
+            0.37639809693808746
+          ],
+          "out": [
+            0.3723361786597502,
+            0.37639809693808746
+          ],
+          "direct": [
+            0.37375996405586986,
+            0.37639809693808746
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.37341412551111286,
+              0.37639809693808746
+            ],
+            "PCHIP": [
+              0.373760102057645,
+              0.37639809693808746
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.55,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.10698681852213789,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.1089368185221379,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.4909072485230831,
+            0.5126901337191233
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.496969375830306,
+              0.5061869249577828
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.10898681852213789,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.49037099633643777,
+            0.5132263859057686
+          ],
+          "direct": [
+            0.5012345983232647,
+            0.50236500288244
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.49590920121173787,
+              0.507247099576351
+            ],
+            "PCHIP": [
+              0.5017986911211032,
+              0.5017986911211032
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.10903681852213788,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.48986077539760486,
+            0.5137366068446015
+          ],
+          "direct": [
+            0.4984500789026116,
+            0.5051495223030931
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.4950178023328676,
+              0.5081384984552213
+            ],
+            "PCHIP": [
+              0.49849699733575414,
+              0.5051003849064523
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.11098681852213789,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "feasible",
+          "in": [
+            0.4846132448640983,
+            0.5189841373781081
+          ],
+          "out": [
+            0.47737468436285,
+            0.5262226978793564
+          ],
+          "direct": [
+            0.4808172667304764,
+            0.5227823344752283
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.47985065033259866,
+              0.5233056504554902
+            ],
+            "PCHIP": [
+              0.4808237709999549,
+              0.5227736112422515
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.16414281697693348,
+          "slip_box": [
+            0.37139809693808745,
+            0.37639809693808746
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.16609281697693348,
+          "slip_box": [
+            0.37139809693808745,
+            0.37639809693808746
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.3750313103807942,
+            0.37639809693808746
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.3761156690516635,
+              0.37639809693808746
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.16614281697693348,
+          "slip_box": [
+            0.37139809693808745,
+            0.37639809693808746
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.37496528601746815,
+            0.37639809693808746
+          ],
+          "direct": [
+            0.37639793269383653,
+            0.37639809693808746
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.37604948432017515,
+              0.37639809693808746
+            ],
+            "PCHIP": [
+              0.37639809693808746,
+              0.37639809693808746
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.16619281697693347,
+          "slip_box": [
+            0.37139809693808745,
+            0.37639809693808746
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.3748992764216169,
+            0.37639809693808746
+          ],
+          "direct": [
+            0.3763316960632207,
+            0.37639809693808746
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.3759833145607878,
+              0.37639809693808746
+            ],
+            "PCHIP": [
+              0.37633185963504434,
+              0.37639809693808746
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.16814281697693348,
+          "slip_box": [
+            0.37139809693808745,
+            0.37639809693808746
+          ],
+          "state": "feasible",
+          "in": [
+            0.3751873927543873,
+            0.37639809693808746
+          ],
+          "out": [
+            0.3723361786597502,
+            0.37639809693808746
+          ],
+          "direct": [
+            0.37375996405586986,
+            0.37639809693808746
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.37341412551111286,
+              0.37639809693808746
+            ],
+            "PCHIP": [
+              0.373760102057645,
+              0.37639809693808746
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.4919717657696496,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.49392176576964963,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.018938419976081977,
+            0.02
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.019797369255710906,
+              0.02
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.49397176576964963,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.018887168552353728,
+            0.02
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.019746109376803878,
+              0.02
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.4940217657696496,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.018835917391526402,
+            0.02
+          ],
+          "direct": [
+            0.01994951483329721,
+            0.02
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.0196948497626398,
+              0.02
+            ],
+            "PCHIP": [
+              0.019948736838045156,
+              0.02
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.49597176576964963,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "feasible",
+          "in": [
+            0.01906257606397349,
+            0.02
+          ],
+          "out": [
+            0.016837326291627486,
+            0.02
+          ],
+          "direct": [
+            0.01795045908970777,
+            0.02
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.01769593041286105,
+              0.02
+            ],
+            "PCHIP": [
+              0.017949679724896306,
+              0.02
+            ]
+          }
+        }
+      ]
+    },
+    "T75 s+=10": {
+      "reference": [
+        0.22499579024594635,
+        0.9650830251206359,
+        0.6905410024251244,
+        0.0383778997047202
+      ],
+      "methods": {
+        "small_origin": [
+          0.23448060042248914,
+          0.9797126553275209,
+          0.691623804426168,
+          0.038517353223719776
+        ],
+        "linear": [
+          0.22481726721351808,
+          0.9648343675189515,
+          0.6905240743528531,
+          0.038372225168175164
+        ],
+        "PCHIP": [
+          0.22499677238947322,
+          0.9650819929275054,
+          0.6905406868517971,
+          0.03837805993888751
+        ]
+      },
+      "boundary": [
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.3491069114481785,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.3510569114481785,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.69418913592265,
+            0.6965406868517972
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6952084202546351,
+              0.6955240743528531
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.3511069114481785,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6941241027790822,
+            0.6965406868517972
+          ],
+          "direct": [
+            0.6955408992139769,
+            0.6955410024251244
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6951433227485981,
+              0.6955240743528531
+            ],
+            "PCHIP": [
+              0.6955406868517972,
+              0.6955406868517972
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.3511569114481785,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6940590760398218,
+            0.6965406868517972
+          ],
+          "direct": [
+            0.6954757721962646,
+            0.6955410024251244
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6950782316842508,
+              0.6955240743528531
+            ],
+            "PCHIP": [
+              0.6954755596360436,
+              0.6955406868517972
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.3531069114481785,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "feasible",
+          "in": [
+            0.6943547463098688,
+            0.6945406868517972
+          ],
+          "out": [
+            0.6915279797499687,
+            0.6965406868517972
+          ],
+          "direct": [
+            0.692940809938805,
+            0.6955410024251244
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6925446554931068,
+              0.6955240743528531
+            ],
+            "PCHIP": [
+              0.6929405897438088,
+              0.6955406868517972
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.3491069114481785,
+          "slip_box": [
+            0.6935406868517972,
+            0.6985406868517972
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.3510569114481785,
+          "slip_box": [
+            0.6935406868517972,
+            0.6985406868517972
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.69418913592265,
+            0.6965406868517972
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6952084202546351,
+              0.6955240743528531
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.3511069114481785,
+          "slip_box": [
+            0.6935406868517972,
+            0.6985406868517972
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6941241027790822,
+            0.6965406868517972
+          ],
+          "direct": [
+            0.6955408992139769,
+            0.6955410024251244
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6951433227485981,
+              0.6955240743528531
+            ],
+            "PCHIP": [
+              0.6955406868517972,
+              0.6955406868517972
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.3511569114481785,
+          "slip_box": [
+            0.6935406868517972,
+            0.6985406868517972
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6940590760398218,
+            0.6965406868517972
+          ],
+          "direct": [
+            0.6954757721962646,
+            0.6955410024251244
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6950782316842508,
+              0.6955240743528531
+            ],
+            "PCHIP": [
+              0.6954755596360436,
+              0.6955406868517972
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.3531069114481785,
+          "slip_box": [
+            0.6935406868517972,
+            0.6985406868517972
+          ],
+          "state": "feasible",
+          "in": [
+            0.6943547463098688,
+            0.6945406868517972
+          ],
+          "out": [
+            0.6935406868517972,
+            0.6965406868517972
+          ],
+          "direct": [
+            0.6935406868517972,
+            0.6955410024251244
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6935406868517972,
+              0.6955240743528531
+            ],
+            "PCHIP": [
+              0.6935406868517972,
+              0.6955406868517972
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.55,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.337727573335471,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.339677573335471,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.7091662166134778,
+            0.7115406868517972
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7102011996289064,
+              0.7105240743528531
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.339727573335471,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.7090995949642012,
+            0.7115406868517972
+          ],
+          "direct": [
+            0.7105408509018831,
+            0.7105410024251244
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7101345040579488,
+              0.7105240743528531
+            ],
+            "PCHIP": [
+              0.7105406868517972,
+              0.7105406868517972
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.339777573335471,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.7090329809152053,
+            0.7115406868517972
+          ],
+          "direct": [
+            0.7104741216758752,
+            0.7105410024251244
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.710067816134381,
+              0.7105240743528531
+            ],
+            "PCHIP": [
+              0.710473957398261,
+              0.7105406868517972
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.341727573335471,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "feasible",
+          "in": [
+            0.709315678899205,
+            0.7095406868517972
+          ],
+          "out": [
+            0.7064408984482691,
+            0.7115406868517972
+          ],
+          "direct": [
+            0.7078776038143348,
+            0.7105410024251244
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7074728887767059,
+              0.7105240743528531
+            ],
+            "PCHIP": [
+              0.7078774307749859,
+              0.7105406868517972
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.3468091389717661,
+          "slip_box": [
+            0.6935406868517972,
+            0.6985406868517972
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.3487591389717661,
+          "slip_box": [
+            0.6935406868517972,
+            0.6985406868517972
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6971847538952578,
+            0.6985406868517972
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6982070370012919,
+              0.6985406868517972
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.3488091389717661,
+          "slip_box": [
+            0.6935406868517972,
+            0.6985406868517972
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6971194213618759,
+            0.6985406868517972
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6981416383475876,
+              0.6985406868517972
+            ],
+            "PCHIP": [
+              0.6985406868517972,
+              0.6985406868517972
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.34885913897176607,
+          "slip_box": [
+            0.6935406868517972,
+            0.6985406868517972
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6970540954507978,
+            0.6985406868517972
+          ],
+          "direct": [
+            0.6984754610574156,
+            0.6985406868517972
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6980762463552883,
+              0.6985406868517972
+            ],
+            "PCHIP": [
+              0.6984752577191811,
+              0.6985406868517972
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.3508091389717661,
+          "slip_box": [
+            0.6935406868517972,
+            0.6985406868517972
+          ],
+          "state": "feasible",
+          "in": [
+            0.6973474442962548,
+            0.6985406868517972
+          ],
+          "out": [
+            0.6945114990435847,
+            0.6985406868517972
+          ],
+          "direct": [
+            0.6959288938914943,
+            0.6985406868517972
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6955311028733897,
+              0.6985406868517972
+            ],
+            "PCHIP": [
+              0.6959286827111317,
+              0.6985406868517972
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.55,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.2229967723894732,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.22494677238947322,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.9498605445079341,
+            0.9803034413470767
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.9572024102937646,
+              0.9724663247441383
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.22499677238947322,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.9490904362241648,
+            0.981073549630846
+          ],
+          "direct": [
+            0.9644182264424371,
+            0.9657478237988347
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.9558486038716019,
+              0.9738201311663011
+            ],
+            "PCHIP": [
+              0.9650819929275054,
+              0.9650819929275054
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.2250467723894732,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.9483578411338978,
+            0.981806144721113
+          ],
+          "direct": [
+            0.9602930215171431,
+            0.9698730287241287
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.9546733574527735,
+              0.9749953775851294
+            ],
+            "PCHIP": [
+              0.9603383469416693,
+              0.9698256389133415
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.22699677238947322,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "feasible",
+          "in": [
+            0.9400293478186413,
+            0.9901346380363695
+          ],
+          "out": [
+            0.9304853582456304,
+            0.9996786276093804
+          ],
+          "direct": [
+            0.9350092982674435,
+            0.9951567519738284
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.9334539430813515,
+              0.9962147919565514
+            ],
+            "PCHIP": [
+              0.9350156148689848,
+              0.995148370986026
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.3468091389717661,
+          "slip_box": [
+            0.6935406868517972,
+            0.6985406868517972
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.3487591389717661,
+          "slip_box": [
+            0.6935406868517972,
+            0.6985406868517972
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6971847538952578,
+            0.6985406868517972
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6982070370012919,
+              0.6985406868517972
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.3488091389717661,
+          "slip_box": [
+            0.6935406868517972,
+            0.6985406868517972
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6971194213618759,
+            0.6985406868517972
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6981416383475876,
+              0.6985406868517972
+            ],
+            "PCHIP": [
+              0.6985406868517972,
+              0.6985406868517972
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.34885913897176607,
+          "slip_box": [
+            0.6935406868517972,
+            0.6985406868517972
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6970540954507978,
+            0.6985406868517972
+          ],
+          "direct": [
+            0.6984754610574156,
+            0.6985406868517972
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6980762463552883,
+              0.6985406868517972
+            ],
+            "PCHIP": [
+              0.6984752577191811,
+              0.6985406868517972
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.3508091389717661,
+          "slip_box": [
+            0.6935406868517972,
+            0.6985406868517972
+          ],
+          "state": "feasible",
+          "in": [
+            0.6973474442962548,
+            0.6985406868517972
+          ],
+          "out": [
+            0.6945114990435847,
+            0.6985406868517972
+          ],
+          "direct": [
+            0.6959288938914943,
+            0.6985406868517972
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6955311028733897,
+              0.6985406868517972
+            ],
+            "PCHIP": [
+              0.6959286827111317,
+              0.6985406868517972
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.55,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        }
+      ]
+    },
+    "T75 s+=15": {
+      "reference": [
+        0.33873660139893114,
+        1.410218840655019,
+        0.9977536799968558,
+        0.05897177994696553
+      ],
+      "methods": {
+        "small_origin": [
+          0.36177755745752715,
+          1.4447336921677427,
+          1.0002445505413338,
+          0.05942800361265907
+        ],
+        "linear": [
+          0.3385455715532272,
+          1.4099755313423454,
+          0.997741886143718,
+          0.05896267522441614
+        ],
+        "PCHIP": [
+          0.3387791430320497,
+          1.41026279938286,
+          0.9977536755075922,
+          0.058974466139427105
+        ]
+      },
+      "boundary": [
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.5279386698431418,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.5298886698431418,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.0014034807230603,
+            1.0037536755075922
+          ],
+          "direct": [
+            1.0027393720914657,
+            1.0027536799968557
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.0023373358676908,
+              1.0027418861437178
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.5299386698431418,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.0013385230954337,
+            1.0037536755075922
+          ],
+          "direct": [
+            1.0026743539203558,
+            1.0027536799968557
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.0022723430094393,
+              1.0027418861437178
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.5299886698431417,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.0012735696823631,
+            1.0037536755075922
+          ],
+          "direct": [
+            1.0026093399870335,
+            1.0027536799968557
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.002207354379256,
+              1.0027418861437178
+            ],
+            "PCHIP": [
+              1.0026886559333856,
+              1.002753675507592
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.5319386698431418,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "feasible",
+          "in": [
+            1.001569729417149,
+            1.0017536755075922
+          ],
+          "out": [
+            0.9987436526138049,
+            1.0037536755075922
+          ],
+          "direct": [
+            1.0000770805924857,
+            1.0027536799968557
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.9996760742915352,
+              1.0027418861437178
+            ],
+            "PCHIP": [
+              1.0001561782208006,
+              1.002753675507592
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.5279386698431418,
+          "slip_box": [
+            1.000753675507592,
+            1.0057536755075922
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.5298886698431418,
+          "slip_box": [
+            1.000753675507592,
+            1.0057536755075922
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.0014034807230603,
+            1.0037536755075922
+          ],
+          "direct": [
+            1.0027393720914657,
+            1.0027536799968557
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.0023373358676908,
+              1.0027418861437178
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.5299386698431418,
+          "slip_box": [
+            1.000753675507592,
+            1.0057536755075922
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.0013385230954337,
+            1.0037536755075922
+          ],
+          "direct": [
+            1.0026743539203558,
+            1.0027536799968557
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.0022723430094393,
+              1.0027418861437178
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.5299886698431417,
+          "slip_box": [
+            1.000753675507592,
+            1.0057536755075922
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.0012735696823631,
+            1.0037536755075922
+          ],
+          "direct": [
+            1.0026093399870335,
+            1.0027536799968557
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.002207354379256,
+              1.0027418861437178
+            ],
+            "PCHIP": [
+              1.0026886559333856,
+              1.002753675507592
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.5319386698431418,
+          "slip_box": [
+            1.000753675507592,
+            1.0057536755075922
+          ],
+          "state": "feasible",
+          "in": [
+            1.001569729417149,
+            1.0017536755075922
+          ],
+          "out": [
+            1.000753675507592,
+            1.0037536755075922
+          ],
+          "direct": [
+            1.000753675507592,
+            1.0027536799968557
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.000753675507592,
+              1.0027418861437178
+            ],
+            "PCHIP": [
+              1.000753675507592,
+              1.002753675507592
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.55,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.5164927386944395,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.5184427386944395,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.01638865325653,
+            1.018753675507592
+          ],
+          "direct": [
+            1.017739047318225,
+            1.0177536799968558
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.0173309474160042,
+              1.017741886143718
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.5184927386944395,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.0163226748494112,
+            1.018753675507592
+          ],
+          "direct": [
+            1.0176730026289842,
+            1.0177536799968558
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.017264930440665,
+              1.017741886143718
+            ],
+            "PCHIP": [
+              1.0177536755075922,
+              1.0177536755075922
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.5185427386944395,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.016256701157614,
+            1.018753675507592
+          ],
+          "direct": [
+            1.0176069626820883,
+            1.0177536799968558
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.0171989181963634,
+              1.017741886143718
+            ],
+            "PCHIP": [
+              1.017687629384553,
+              1.0177536755075922
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.5204927386944395,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "feasible",
+          "in": [
+            1.016544730203001,
+            1.016753675507592
+          ],
+          "out": [
+            1.013687379995937,
+            1.018753675507592
+          ],
+          "direct": [
+            1.0150350784552802,
+            1.0177536799968558
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.0146281056325823,
+              1.017741886143718
+            ],
+            "PCHIP": [
+              1.0151155062374964,
+              1.0177536755075922
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.5256352329515788,
+          "slip_box": [
+            1.000753675507592,
+            1.0057536755075922
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.5275852329515788,
+          "slip_box": [
+            1.000753675507592,
+            1.0057536755075922
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.0044006013227378,
+            1.0057536755075922
+          ],
+          "direct": [
+            1.0057393073022505,
+            1.0057536755075922
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.0053360942995995,
+              1.0057536755075922
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.5276352329515788,
+          "slip_box": [
+            1.000753675507592,
+            1.0057536755075922
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.0043354473289776,
+            1.0057536755075922
+          ],
+          "direct": [
+            1.0056740916783842,
+            1.0057536755075922
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.0052709044432135,
+              1.0057536755075922
+            ],
+            "PCHIP": [
+              1.0057536755075922,
+              1.0057536755075922
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.5276852329515788,
+          "slip_box": [
+            1.000753675507592,
+            1.0057536755075922
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.0042702976440452,
+            1.0057536755075922
+          ],
+          "direct": [
+            1.0056088803872771,
+            1.0057536755075922
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.0052057189095744,
+              1.0057536755075922
+            ],
+            "PCHIP": [
+              1.0056884584742554,
+              1.0057536755075922
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.5296352329515788,
+          "slip_box": [
+            1.000753675507592,
+            1.0057536755075922
+          ],
+          "state": "feasible",
+          "in": [
+            1.0045649470562084,
+            1.0057536755075922
+          ],
+          "out": [
+            1.0017327988023197,
+            1.0057536755075922
+          ],
+          "direct": [
+            1.0030689974076283,
+            1.0057536755075922
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.0026668327298902,
+              1.0057536755075922
+            ],
+            "PCHIP": [
+              1.0031483532744678,
+              1.0057536755075922
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.55,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.3367791430320497,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.3387291430320497,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.3918084667193393,
+            1.4287171320463807
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.39882527031735,
+              1.4211257923673408
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.3387791430320497,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.3908636379065304,
+            1.4296619608591896
+          ],
+          "direct": [
+            1.4048501698482332,
+            1.4155875114618046
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.3973976247109248,
+              1.422553437973766
+            ],
+            "PCHIP": [
+              1.41026279938286,
+              1.41026279938286
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.3388291430320497,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.389964883502246,
+            1.430560715263474
+          ],
+          "direct": [
+            1.402300315506051,
+            1.4181373658039869
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.396116088729746,
+              1.423834973954945
+            ],
+            "PCHIP": [
+              1.4044421109095604,
+              1.4160834878561597
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.3407791430320497,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "feasible",
+          "in": [
+            1.379323991811253,
+            1.441201606954467
+          ],
+          "out": [
+            1.3680603029152885,
+            1.4524652958504316
+          ],
+          "direct": [
+            1.3729637846443263,
+            1.4474738966657115
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.3710227354560816,
+              1.4489283272286093
+            ],
+            "PCHIP": [
+              1.3733966011502214,
+              1.4471289976154986
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.5256352329515788,
+          "slip_box": [
+            1.000753675507592,
+            1.0057536755075922
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.5275852329515788,
+          "slip_box": [
+            1.000753675507592,
+            1.0057536755075922
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.0044006013227378,
+            1.0057536755075922
+          ],
+          "direct": [
+            1.0057393073022505,
+            1.0057536755075922
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.0053360942995995,
+              1.0057536755075922
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.5276352329515788,
+          "slip_box": [
+            1.000753675507592,
+            1.0057536755075922
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.0043354473289776,
+            1.0057536755075922
+          ],
+          "direct": [
+            1.0056740916783842,
+            1.0057536755075922
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.0052709044432135,
+              1.0057536755075922
+            ],
+            "PCHIP": [
+              1.0057536755075922,
+              1.0057536755075922
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.5276852329515788,
+          "slip_box": [
+            1.000753675507592,
+            1.0057536755075922
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.0042702976440452,
+            1.0057536755075922
+          ],
+          "direct": [
+            1.0056088803872771,
+            1.0057536755075922
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.0052057189095744,
+              1.0057536755075922
+            ],
+            "PCHIP": [
+              1.0056884584742554,
+              1.0057536755075922
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.5296352329515788,
+          "slip_box": [
+            1.000753675507592,
+            1.0057536755075922
+          ],
+          "state": "feasible",
+          "in": [
+            1.0045649470562084,
+            1.0057536755075922
+          ],
+          "out": [
+            1.0017327988023197,
+            1.0057536755075922
+          ],
+          "direct": [
+            1.0030689974076283,
+            1.0057536755075922
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.0026668327298902,
+              1.0057536755075922
+            ],
+            "PCHIP": [
+              1.0031483532744678,
+              1.0057536755075922
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.55,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        }
+      ]
+    },
+    "triangular90": {
+      "reference": [
+        0.2999433246283053,
+        1.0692107479618378,
+        0.7037640741049637,
+        0.05185019134208184
+      ],
+      "methods": {
+        "small_origin": [
+          0.31757974487079,
+          1.095898727178091,
+          0.7057121462646971,
+          0.05216777502209867
+        ],
+        "linear": [
+          0.29988759948440846,
+          1.0691367872671915,
+          0.7037596727002806,
+          0.05184794121886421
+        ],
+        "PCHIP": [
+          0.2999442715986315,
+          1.0692097876084914,
+          0.70376378598296,
+          0.05185034011170159
+        ]
+      },
+      "boundary": [
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.46692204698933304,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.46887204698933305,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.7074132734142267,
+            0.70976378598296
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7087086749848026,
+              0.7087596727002806
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.46892204698933304,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.707348298447579,
+            0.70976378598296
+          ],
+          "direct": [
+            0.7087639583193368,
+            0.7087640741049637
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7086436336177147,
+              0.7087596727002806
+            ],
+            "PCHIP": [
+              0.7087637859829599,
+              0.70876378598296
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.46897204698933304,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.7072833282512836,
+            0.70976378598296
+          ],
+          "direct": [
+            0.7086989133873203,
+            0.7087640741049637
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7085785970497951,
+              0.7087596727002806
+            ],
+            "PCHIP": [
+              0.708698740908766,
+              0.70876378598296
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.47092204698933304,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "feasible",
+          "in": [
+            0.7075793779567479,
+            0.70776378598296
+          ],
+          "out": [
+            0.7047531842190515,
+            0.70976378598296
+          ],
+          "direct": [
+            0.7061658797271488,
+            0.7087640741049637
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7060458867806845,
+              0.7087596727002806
+            ],
+            "PCHIP": [
+              0.7061657017514291,
+              0.70876378598296
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.46692204698933304,
+          "slip_box": [
+            0.70676378598296,
+            0.71176378598296
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.46887204698933305,
+          "slip_box": [
+            0.70676378598296,
+            0.71176378598296
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.7074132734142267,
+            0.70976378598296
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7087086749848026,
+              0.7087596727002806
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.46892204698933304,
+          "slip_box": [
+            0.70676378598296,
+            0.71176378598296
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.707348298447579,
+            0.70976378598296
+          ],
+          "direct": [
+            0.7087639583193368,
+            0.7087640741049637
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7086436336177147,
+              0.7087596727002806
+            ],
+            "PCHIP": [
+              0.7087637859829599,
+              0.70876378598296
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.46897204698933304,
+          "slip_box": [
+            0.70676378598296,
+            0.71176378598296
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.7072833282512836,
+            0.70976378598296
+          ],
+          "direct": [
+            0.7086989133873203,
+            0.7087640741049637
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7085785970497951,
+              0.7087596727002806
+            ],
+            "PCHIP": [
+              0.708698740908766,
+              0.70876378598296
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.47092204698933304,
+          "slip_box": [
+            0.70676378598296,
+            0.71176378598296
+          ],
+          "state": "feasible",
+          "in": [
+            0.7075793779567479,
+            0.70776378598296
+          ],
+          "out": [
+            0.70676378598296,
+            0.70976378598296
+          ],
+          "direct": [
+            0.70676378598296,
+            0.7087640741049637
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.70676378598296,
+              0.7087596727002806
+            ],
+            "PCHIP": [
+              0.70676378598296,
+              0.70876378598296
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.55,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.4554926295623792,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.4574426295623792,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.7223964166297089,
+            0.72476378598296
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7237077974350944,
+              0.7237596727002806
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.4574926295623792,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.7223302792379241,
+            0.72476378598296
+          ],
+          "direct": [
+            0.723763924102044,
+            0.7237640741049637
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7236415864620583,
+              0.7237596727002806
+            ],
+            "PCHIP": [
+              0.72376378598296,
+              0.72376378598296
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.4575426295623792,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.7222641472636222,
+            0.72476378598296
+          ],
+          "direct": [
+            0.7236977093109418,
+            0.7237640741049637
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7235753809407102,
+              0.7237596727002806
+            ],
+            "PCHIP": [
+              0.7236975710342827,
+              0.72376378598296
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.4594926295623792,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "feasible",
+          "in": [
+            0.7225508796459346,
+            0.72276378598296
+          ],
+          "out": [
+            0.7196891930535716,
+            0.72476378598296
+          ],
+          "direct": [
+            0.7211195549777738,
+            0.7237640741049637
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.720997584795495,
+              0.7237596727002806
+            ],
+            "PCHIP": [
+              0.7211194106123495,
+              0.72376378598296
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.46461998472302174,
+          "slip_box": [
+            0.70676378598296,
+            0.71176378598296
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.46656998472302175,
+          "slip_box": [
+            0.70676378598296,
+            0.71176378598296
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.7104100128025173,
+            0.71176378598296
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7117085031038929,
+              0.71176378598296
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.46661998472302174,
+          "slip_box": [
+            0.70676378598296,
+            0.71176378598296
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.7103448153777937,
+            0.71176378598296
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7116432379290363,
+              0.71176378598296
+            ],
+            "PCHIP": [
+              0.71176378598296,
+              0.71176378598296
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.46666998472302174,
+          "slip_box": [
+            0.70676378598296,
+            0.71176378598296
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.7102796228442593,
+            0.71176378598296
+          ],
+          "direct": [
+            0.7116986829174474,
+            0.71176378598296
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7115779776751687,
+              0.71176378598296
+            ],
+            "PCHIP": [
+              0.7116985170497134,
+              0.71176378598296
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.46861998472302174,
+          "slip_box": [
+            0.70676378598296,
+            0.71176378598296
+          ],
+          "state": "feasible",
+          "in": [
+            0.7105739582680697,
+            0.71176378598296
+          ],
+          "out": [
+            0.7077409008948525,
+            0.71176378598296
+          ],
+          "direct": [
+            0.7091570129545139,
+            0.71176378598296
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7090366376458894,
+              0.71176378598296
+            ],
+            "PCHIP": [
+              0.709156841478382,
+              0.71176378598296
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.55,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.2979442715986315,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.2998942715986315,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.05178717075128,
+            1.0866324044657028
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.0671363340303512,
+              1.0711372405040318
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.2999442715986315,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.0508981074012256,
+            1.0875214678157572
+          ],
+          "direct": [
+            1.068457039959566,
+            1.0699644559641095
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.0633063721608158,
+              1.0749672023735672
+            ],
+            "PCHIP": [
+              1.0692097876084914,
+              1.0692097876084914
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.2999942715986315,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            1.0500523869476455,
+            1.0883671882693373
+          ],
+          "direct": [
+            1.0636821854983631,
+            1.0747393104253125
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.061137370571425,
+              1.077136203962958
+            ],
+            "PCHIP": [
+              1.063732842551267,
+              1.0746867326657157
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.3019442715986315,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "feasible",
+          "in": [
+            1.0401501333390908,
+            1.098269441877892
+          ],
+          "out": [
+            1.0294351650056452,
+            1.1089844102113375
+          ],
+          "direct": [
+            1.0345070714686013,
+            1.1039144244550743
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              1.0339548199159023,
+              1.1043187546184807
+            ],
+            "PCHIP": [
+              1.0345142967430414,
+              1.1039052784739414
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.46461998472302174,
+          "slip_box": [
+            0.70676378598296,
+            0.71176378598296
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.46656998472302175,
+          "slip_box": [
+            0.70676378598296,
+            0.71176378598296
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.7104100128025173,
+            0.71176378598296
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7117085031038929,
+              0.71176378598296
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.46661998472302174,
+          "slip_box": [
+            0.70676378598296,
+            0.71176378598296
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.7103448153777937,
+            0.71176378598296
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7116432379290363,
+              0.71176378598296
+            ],
+            "PCHIP": [
+              0.71176378598296,
+              0.71176378598296
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.46666998472302174,
+          "slip_box": [
+            0.70676378598296,
+            0.71176378598296
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.7102796228442593,
+            0.71176378598296
+          ],
+          "direct": [
+            0.7116986829174474,
+            0.71176378598296
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7115779776751687,
+              0.71176378598296
+            ],
+            "PCHIP": [
+              0.7116985170497134,
+              0.71176378598296
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.46861998472302174,
+          "slip_box": [
+            0.70676378598296,
+            0.71176378598296
+          ],
+          "state": "feasible",
+          "in": [
+            0.7105739582680697,
+            0.71176378598296
+          ],
+          "out": [
+            0.7077409008948525,
+            0.71176378598296
+          ],
+          "direct": [
+            0.7091570129545139,
+            0.71176378598296
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.7090366376458894,
+              0.71176378598296
+            ],
+            "PCHIP": [
+              0.709156841478382,
+              0.71176378598296
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.55,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        }
+      ]
+    },
+    "trapezoidal30": {
+      "reference": [
+        0.13809650844472826,
+        0.844908122575068,
+        0.6760209400766964,
+        0.023204904052357027
+      ],
+      "methods": {
+        "small_origin": [
+          0.141493245956125,
+          0.8502621090409919,
+          0.6764198953808592,
+          0.023242627848286675
+        ],
+        "linear": [
+          0.13797990495443327,
+          0.8447374486667322,
+          0.6760085274883176,
+          0.023202206049569966
+        ],
+        "PCHIP": [
+          0.1380949107613282,
+          0.844909211234139,
+          0.676021003722651,
+          0.02320472028774131
+        ]
+      },
+      "boundary": [
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.2123118030802498,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.2142618030802498,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.67966621810572,
+            0.682021003722651
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6808177546456496,
+              0.6810085274883176
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.2143118030802498,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6796009963692398,
+            0.682021003722651
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6807524043234344,
+              0.6810085274883176
+            ],
+            "PCHIP": [
+              0.681021003722651,
+              0.681021003722651
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.2143618030802498,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6795357853028228,
+            0.682021003722651
+          ],
+          "direct": [
+            0.6809558826538309,
+            0.6810209400766964
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6806870647946384,
+              0.6810085274883176
+            ],
+            "PCHIP": [
+              0.6809556256019955,
+              0.681021003722651
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.2163118030802498,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "feasible",
+          "in": [
+            0.6798301732344918,
+            0.680021003722651
+          ],
+          "out": [
+            0.6770007432512026,
+            0.682021003722651
+          ],
+          "direct": [
+            0.6784144274776143,
+            0.6810209400766964
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6781471068680722,
+              0.6810085274883176
+            ],
+            "PCHIP": [
+              0.6784141909673167,
+              0.681021003722651
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.2123118030802498,
+          "slip_box": [
+            0.679021003722651,
+            0.684021003722651
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.2142618030802498,
+          "slip_box": [
+            0.679021003722651,
+            0.684021003722651
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.67966621810572,
+            0.682021003722651
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6808177546456496,
+              0.6810085274883176
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.2143118030802498,
+          "slip_box": [
+            0.679021003722651,
+            0.684021003722651
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6796009963692398,
+            0.682021003722651
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6807524043234344,
+              0.6810085274883176
+            ],
+            "PCHIP": [
+              0.681021003722651,
+              0.681021003722651
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.2143618030802498,
+          "slip_box": [
+            0.679021003722651,
+            0.684021003722651
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6795357853028228,
+            0.682021003722651
+          ],
+          "direct": [
+            0.6809558826538309,
+            0.6810209400766964
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6806870647946384,
+              0.6810085274883176
+            ],
+            "PCHIP": [
+              0.6809556256019955,
+              0.681021003722651
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.2163118030802498,
+          "slip_box": [
+            0.679021003722651,
+            0.684021003722651
+          ],
+          "state": "feasible",
+          "in": [
+            0.6798301732344918,
+            0.680021003722651
+          ],
+          "out": [
+            0.679021003722651,
+            0.682021003722651
+          ],
+          "direct": [
+            0.679021003722651,
+            0.6810209400766964
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.679021003722651,
+              0.6810085274883176
+            ],
+            "PCHIP": [
+              0.679021003722651,
+              0.681021003722651
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.005,
+          "near_tolerance": 0.55,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.20107117647308573,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.20302117647308573,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6946267989107244,
+            0.697021003722651
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6958108092589976,
+              0.6960085274883177
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.20307117647308573,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6945588069938249,
+            0.697021003722651
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6957426549894742,
+              0.6960085274883177
+            ],
+            "PCHIP": [
+              0.696021003722651,
+              0.696021003722651
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.20312117647308572,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6944908292846862,
+            0.697021003722651
+          ],
+          "direct": [
+            0.6959532076270021,
+            0.6960209400766965
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6956745151098751,
+              0.6960085274883177
+            ],
+            "PCHIP": [
+              0.6959528150853624,
+              0.696021003722651
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.20507117647308573,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "feasible",
+          "in": [
+            0.6947614751243483,
+            0.695021003722651
+          ],
+          "out": [
+            0.6918505779618462,
+            0.697021003722651
+          ],
+          "direct": [
+            0.6933048845640328,
+            0.6960209400766965
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6930280776680328,
+              0.6960085274883177
+            ],
+            "PCHIP": [
+              0.6933045178969066,
+              0.696021003722651
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.21002645989224747,
+          "slip_box": [
+            0.679021003722651,
+            0.684021003722651
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.21197645989224748,
+          "slip_box": [
+            0.679021003722651,
+            0.684021003722651
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6826589086575803,
+            0.684021003722651
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6838164575648403,
+              0.684021003722651
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.21202645989224747,
+          "slip_box": [
+            0.679021003722651,
+            0.684021003722651
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6825931852881068,
+            0.684021003722651
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.683750599752902,
+              0.684021003722651
+            ],
+            "PCHIP": [
+              0.684021003722651,
+              0.684021003722651
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.21207645989224747,
+          "slip_box": [
+            0.679021003722651,
+            0.684021003722651
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6825274731935225,
+            0.684021003722651
+          ],
+          "direct": [
+            0.6839553990945281,
+            0.684021003722651
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6836847533487289,
+              0.684021003722651
+            ],
+            "PCHIP": [
+              0.6839551169642235,
+              0.684021003722651
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.21402645989224747,
+          "slip_box": [
+            0.679021003722651,
+            0.684021003722651
+          ],
+          "state": "feasible",
+          "in": [
+            0.6828178986357443,
+            0.684021003722651
+          ],
+          "out": [
+            0.679973351622552,
+            0.684021003722651
+          ],
+          "direct": [
+            0.6813945760739205,
+            0.684021003722651
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6811254950607277,
+              0.684021003722651
+            ],
+            "PCHIP": [
+              0.681394315411683,
+              0.684021003722651
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.02,
+          "near_tolerance": 0.55,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.1360949107613282,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.13804491076132822,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.8327719799944997,
+            0.8570464424737783
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.8405015053398412,
+              0.8489733919936231
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.1380949107613282,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.8321684740016936,
+            0.8576499484665844
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.8391027164685915,
+              0.8503721808648729
+            ],
+            "PCHIP": [
+              0.844909211234139,
+              0.844909211234139
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.1381449107613282,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.8315943055569744,
+            0.8582241169113035
+          ],
+          "direct": [
+            0.8412515224286983,
+            0.8485647227214377
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.8379874710355919,
+              0.8514874262978724
+            ],
+            "PCHIP": [
+              0.8411927625157883,
+              0.8486256599524896
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.1400949107613282,
+          "slip_box": [
+            0.0,
+            null
+          ],
+          "state": "feasible",
+          "in": [
+            0.8254633135457521,
+            0.8643551089225259
+          ],
+          "out": [
+            0.817561069861233,
+            0.872257352607045
+          ],
+          "direct": [
+            0.821329777073324,
+            0.868486468076812
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.8204860600469011,
+              0.8689888372865633
+            ],
+            "PCHIP": [
+              0.8213215101370565,
+              0.8684969123312215
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.21002645989224747,
+          "slip_box": [
+            0.679021003722651,
+            0.684021003722651
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.21197645989224748,
+          "slip_box": [
+            0.679021003722651,
+            0.684021003722651
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6826589086575803,
+            0.684021003722651
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6838164575648403,
+              0.684021003722651
+            ],
+            "PCHIP": null
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.21202645989224747,
+          "slip_box": [
+            0.679021003722651,
+            0.684021003722651
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6825931852881068,
+            0.684021003722651
+          ],
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.683750599752902,
+              0.684021003722651
+            ],
+            "PCHIP": [
+              0.684021003722651,
+              0.684021003722651
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.21207645989224747,
+          "slip_box": [
+            0.679021003722651,
+            0.684021003722651
+          ],
+          "state": "undetermined",
+          "in": null,
+          "out": [
+            0.6825274731935225,
+            0.684021003722651
+          ],
+          "direct": [
+            0.6839553990945281,
+            0.684021003722651
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6836847533487289,
+              0.684021003722651
+            ],
+            "PCHIP": [
+              0.6839551169642235,
+              0.684021003722651
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.21402645989224747,
+          "slip_box": [
+            0.679021003722651,
+            0.684021003722651
+          ],
+          "state": "feasible",
+          "in": [
+            0.6828178986357443,
+            0.684021003722651
+          ],
+          "out": [
+            0.679973351622552,
+            0.684021003722651
+          ],
+          "direct": [
+            0.6813945760739205,
+            0.684021003722651
+          ],
+          "predicted": {
+            "small_origin": null,
+            "linear": [
+              0.6811254950607277,
+              0.684021003722651
+            ],
+            "PCHIP": [
+              0.681394315411683,
+              0.684021003722651
+            ]
+          }
+        },
+        {
+          "outer_tolerance": 0.5,
+          "near_tolerance": 0.55,
+          "slip_box": [
+            0.0,
+            0.02
+          ],
+          "state": "infeasible",
+          "in": null,
+          "out": null,
+          "direct": null,
+          "predicted": {
+            "small_origin": null,
+            "linear": null,
+            "PCHIP": null
+          }
+        }
+      ]
+    }
+  },
+  "min_midpoint_slack_outer_near": [
+    0.008533783735769001,
+    0.006457838602281912
+  ],
+  "direct_root": 0.46310297219105706,
+  "library_root": 0.46310217319176117,
+  "root_difference": -7.989992958923331e-07,
+  "direct_root_residual": 1.5501488981328748e-13,
+  "shear_within_velocity_feasible": {
+    "T75 s+=2.5": true,
+    "T75 s+=5": true,
+    "T75 s+=10": true,
+    "T75 s+=15": false,
+    "triangular90": false,
+    "trapezoidal30": true
+  },
+  "critical_pitch": {
+    "5.3": {
+      "status": "PASS_CELL_ONLY",
+      "sha256": "53b0dda168f1a72cebfd8936bd5cdfddd7dd9ba525e21d4ee00eaa01a0809264",
+      "80": {
+        "origin": 0.4578069240477987,
+        "direct_RMS": 0.16759138913698562,
+        "direct_bopt": 0.4099501468569933,
+        "feasible": true
+      },
+      "160": {
+        "origin": 0.4581557482227589,
+        "direct_RMS": 0.16807398335955756,
+        "direct_bopt": 0.4087180724273229,
+        "feasible": true,
+        "library_RMS": 0.16807430853639746,
+        "library_bopt": 0.4087179616667667,
+        "library_feasible": true
+      }
+    },
+    "5.4": {
+      "status": "PASS_CELL_ONLY",
+      "sha256": "1813c13009a279900c11ebb68aae7e993fce2bf124bbf0454097c7f56ec89836",
+      "80": {
+        "origin": 0.46706126668123105,
+        "direct_RMS": 0.171187024673325,
+        "direct_bopt": 0.4167140450047512,
+        "feasible": false
+      },
+      "160": {
+        "origin": 0.4674195445997289,
+        "direct_RMS": 0.17167979440291325,
+        "direct_bopt": 0.4154553362005484,
+        "feasible": false,
+        "library_RMS": 0.1716800882056295,
+        "library_bopt": 0.41545524063178624,
+        "library_feasible": false
+      }
+    }
+  }
+}

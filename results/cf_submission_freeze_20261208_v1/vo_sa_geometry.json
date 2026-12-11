@@ -1,0 +1,247 @@
+{
+  "tolerances_outer_near_shear": [
+    0.002,
+    0.003,
+    0.0005
+  ],
+  "grids": {
+    "80": {
+      "triangular90": {
+        "geometry_crest_velocity": 1.8877896610474523,
+        "D_crest_velocity_check_error": 0.0,
+        "E1": {
+          "optimal_nonnegative_slip": 0.7071415243584483,
+          "scores_outer_near_shear": [
+            0.002,
+            0.4703817151660324,
+            0.05194952984752934
+          ],
+          "margins": [
+            0.0,
+            -0.4673817151660324,
+            -0.05144952984752934
+          ],
+          "meets_all": false
+        },
+        "geometry_anchored_VO_SA": {
+          "scores_outer_near_shear": [
+            0.0019933806082050166,
+            0.002738963830869384,
+            0.0003103302038208364
+          ],
+          "margins": [
+            6.619391794983418e-06,
+            0.0002610361691306163,
+            0.00018966979617916362
+          ],
+          "meets_all": true
+        },
+        "outer_matched_VO_SA": {
+          "D_target_outer_shift": 0.0019933806082050166,
+          "scores_outer_near_shear": [
+            0.0,
+            0.0020569741071911393,
+            0.0003103302038208364
+          ],
+          "margins": [
+            0.002,
+            0.0009430258928088608,
+            0.00018966979617916362
+          ],
+          "meets_all": true
+        },
+        "D_reference": {
+          "scores_outer_near_shear": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "margins": [
+            0.002,
+            0.003,
+            0.0005
+          ],
+          "meets_all": true
+        }
+      },
+      "trapezoidal30": {
+        "geometry_crest_velocity": 1.2031064651939585,
+        "D_crest_velocity_check_error": 0.0,
+        "E1": {
+          "optimal_nonnegative_slip": 0.678629930256608,
+          "scores_outer_near_shear": [
+            0.002,
+            0.21620795852643238,
+            0.023245594962320388
+          ],
+          "margins": [
+            0.0,
+            -0.21320795852643237,
+            -0.022745594962320387
+          ],
+          "meets_all": false
+        },
+        "geometry_anchored_VO_SA": {
+          "scores_outer_near_shear": [
+            0.0008579709734687292,
+            0.002957245777887987,
+            0.00044336825919977577
+          ],
+          "margins": [
+            0.0011420290265312708,
+            4.2754222112013126e-05,
+            5.6631740800224244e-05
+          ],
+          "meets_all": true
+        },
+        "outer_matched_VO_SA": {
+          "D_target_outer_shift": 0.0008579709734687292,
+          "scores_outer_near_shear": [
+            0.0,
+            0.002856269398142943,
+            0.00044336825919977577
+          ],
+          "margins": [
+            0.002,
+            0.00014373060185705715,
+            5.6631740800224244e-05
+          ],
+          "meets_all": true
+        },
+        "D_reference": {
+          "scores_outer_near_shear": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "margins": [
+            0.002,
+            0.003,
+            0.0005
+          ],
+          "meets_all": true
+        }
+      }
+    },
+    "160": {
+      "triangular90": {
+        "geometry_crest_velocity": 1.8877896610474523,
+        "D_crest_velocity_check_error": 0.0,
+        "E1": {
+          "optimal_nonnegative_slip": 0.7057640741049637,
+          "scores_outer_near_shear": [
+            0.002,
+            0.47123187787617465,
+            0.05185019134208184
+          ],
+          "margins": [
+            0.0,
+            -0.46823187787617465,
+            -0.05135019134208184
+          ],
+          "meets_all": false
+        },
+        "geometry_anchored_VO_SA": {
+          "scores_outer_near_shear": [
+            0.0004763325856414752,
+            0.0007056172298342599,
+            7.917842485693524e-05
+          ],
+          "margins": [
+            0.0015236674143585247,
+            0.0022943827701657404,
+            0.0004208215751430648
+          ],
+          "meets_all": true
+        },
+        "outer_matched_VO_SA": {
+          "D_target_outer_shift": 0.0004763325856414752,
+          "scores_outer_near_shear": [
+            0.0,
+            0.0005471757005339096,
+            7.917842485693524e-05
+          ],
+          "margins": [
+            0.002,
+            0.0024528242994660905,
+            0.0004208215751430648
+          ],
+          "meets_all": true
+        },
+        "D_reference": {
+          "scores_outer_near_shear": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "margins": [
+            0.002,
+            0.003,
+            0.0005
+          ],
+          "meets_all": true
+        }
+      },
+      "trapezoidal30": {
+        "geometry_crest_velocity": 1.2031064651939585,
+        "D_crest_velocity_check_error": 0.0,
+        "E1": {
+          "optimal_nonnegative_slip": 0.6780209400766964,
+          "scores_outer_near_shear": [
+            0.002,
+            0.21661481326739793,
+            0.023204904052357027
+          ],
+          "margins": [
+            0.0,
+            -0.21361481326739792,
+            -0.022704904052357026
+          ],
+          "meets_all": false
+        },
+        "geometry_anchored_VO_SA": {
+          "scores_outer_near_shear": [
+            0.00021325976738105354,
+            0.0004787903293736892,
+            6.814312393423856e-05
+          ],
+          "margins": [
+            0.0017867402326189464,
+            0.002521209670626311,
+            0.00043185687606576143
+          ],
+          "meets_all": true
+        },
+        "outer_matched_VO_SA": {
+          "D_target_outer_shift": 0.00021325976738105354,
+          "scores_outer_near_shear": [
+            0.0,
+            0.0004362397680624734,
+            6.814312393423856e-05
+          ],
+          "margins": [
+            0.002,
+            0.0025637602319375265,
+            0.00043185687606576143
+          ],
+          "meets_all": true
+        },
+        "D_reference": {
+          "scores_outer_near_shear": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "margins": [
+            0.002,
+            0.003,
+            0.0005
+          ],
+          "meets_all": true
+        }
+      }
+    }
+  },
+  "fraction_of_critical_origin_gap_removed_by_same_base": 0.8102923260288099,
+  "fraction_above_transported_SA_for_same_base": 0.03479689505082177
+}

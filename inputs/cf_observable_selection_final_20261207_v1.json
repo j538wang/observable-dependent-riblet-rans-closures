@@ -1,0 +1,15 @@
+{
+  "parent": "inputs/cf_sa_library_holdout_20261207_v1.json",
+  "critical_pitches_plus": [5.30, 5.40],
+  "cell_cap_seconds_per_pitch": 180,
+  "critical_velocity_tolerances": [0.02, 0.17],
+  "boundary_outer_tolerances": [0.005, 0.02, 0.50],
+  "boundary_offsets_from_PCHIP_minimum": [-0.002, -0.00005, 0, 0.00005, 0.002],
+  "restricted_slip_relative_to_PCHIP_outer_fit": [0.003, 0.008],
+  "finite_box_nonoverlap_fixture": [0, 0.02],
+  "shear_tolerance": 0.05,
+  "shear_empirical_margin": 0.001,
+  "shear_nodes": [5, 30],
+  "KIT_outer_tolerance": 0.02,
+  "KIT_reference_integration_anchor": 100
+}

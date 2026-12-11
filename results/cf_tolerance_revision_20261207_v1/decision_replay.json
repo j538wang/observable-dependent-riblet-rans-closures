@@ -1,0 +1,391 @@
+{
+  "counts": {
+    "small_origin": {
+      "false_feasible": 0,
+      "false_infeasible": 100,
+      "agree": 106
+    },
+    "linear": {
+      "false_feasible": 45,
+      "false_infeasible": 0,
+      "agree": 161
+    },
+    "PCHIP": {
+      "false_feasible": 11,
+      "false_infeasible": 7,
+      "agree": 188
+    },
+    "small_origin_at_most_0.5": {
+      "false_feasible": 0,
+      "false_infeasible": 33,
+      "agree": 41
+    }
+  },
+  "timing": {
+    "build_seconds": 0.05683560000034049,
+    "PCHIP_query_seconds": 1.0190364567582341e-05,
+    "direct_seconds": 0.00710836666742883
+  },
+  "fallback_fractions": [
+    0,
+    0.5533980582524272
+  ],
+  "continuous_break_even_queries": [
+    8.007070770759848,
+    17.960826991467723
+  ],
+  "pitch_inverses": {
+    "80": 5.366987069147351,
+    "160": 5.3534142421021045
+  },
+  "pitch_grid_drift": 0.013572827045246427,
+  "library_root_pitch_delta": -8.624966087107254e-06,
+  "max_grid_metric_drift": {
+    "optimal_l2_rms": 0.0007650985904554264,
+    "outer_constrained_rms_lower_bound": 0.000955203624697365
+  },
+  "shear_checks": [
+    {
+      "case": "T75 s+=2.5",
+      "epsilon_tau": 0.057,
+      "E_tau_direct": 0.008778938061317763,
+      "exact_joint_feasible": true,
+      "decision": "feasible",
+      "inner": [
+        0.17291016832877304,
+        0.21091016832877302
+      ],
+      "outer": [
+        0.17091016832877304,
+        0.21291016832877302
+      ],
+      "shear_status": "feasible",
+      "assurance": "empirical_screen",
+      "slip": 0.19191016832877303,
+      "predicted_E_tau": 0.008779240079718968
+    },
+    {
+      "case": "T75 s+=2.5",
+      "epsilon_tau": 0.059,
+      "E_tau_direct": 0.008778938061317763,
+      "exact_joint_feasible": true,
+      "decision": "feasible",
+      "inner": [
+        0.17291016832877304,
+        0.21091016832877302
+      ],
+      "outer": [
+        0.17091016832877304,
+        0.21291016832877302
+      ],
+      "shear_status": "feasible",
+      "assurance": "empirical_screen",
+      "slip": 0.19191016832877303,
+      "predicted_E_tau": 0.008779240079718968
+    },
+    {
+      "case": "T75 s+=2.5",
+      "epsilon_tau": 0.061,
+      "E_tau_direct": 0.008778938061317763,
+      "exact_joint_feasible": true,
+      "decision": "feasible",
+      "inner": [
+        0.17291016832877304,
+        0.21091016832877302
+      ],
+      "outer": [
+        0.17091016832877304,
+        0.21291016832877302
+      ],
+      "shear_status": "feasible",
+      "assurance": "empirical_screen",
+      "slip": 0.19191016832877303,
+      "predicted_E_tau": 0.008779240079718968
+    },
+    {
+      "case": "T75 s+=5",
+      "epsilon_tau": 0.057,
+      "E_tau_direct": 0.018223776939071182,
+      "exact_joint_feasible": true,
+      "decision": "feasible",
+      "inner": [
+        0.34939809693808743,
+        0.38739809693808747
+      ],
+      "outer": [
+        0.34739809693808743,
+        0.38939809693808747
+      ],
+      "shear_status": "feasible",
+      "assurance": "empirical_screen",
+      "slip": 0.36839809693808745,
+      "predicted_E_tau": 0.018223963408298016
+    },
+    {
+      "case": "T75 s+=5",
+      "epsilon_tau": 0.059,
+      "E_tau_direct": 0.018223776939071182,
+      "exact_joint_feasible": true,
+      "decision": "feasible",
+      "inner": [
+        0.34939809693808743,
+        0.38739809693808747
+      ],
+      "outer": [
+        0.34739809693808743,
+        0.38939809693808747
+      ],
+      "shear_status": "feasible",
+      "assurance": "empirical_screen",
+      "slip": 0.36839809693808745,
+      "predicted_E_tau": 0.018223963408298016
+    },
+    {
+      "case": "T75 s+=5",
+      "epsilon_tau": 0.061,
+      "E_tau_direct": 0.018223776939071182,
+      "exact_joint_feasible": true,
+      "decision": "feasible",
+      "inner": [
+        0.34939809693808743,
+        0.38739809693808747
+      ],
+      "outer": [
+        0.34739809693808743,
+        0.38939809693808747
+      ],
+      "shear_status": "feasible",
+      "assurance": "empirical_screen",
+      "slip": 0.36839809693808745,
+      "predicted_E_tau": 0.018223963408298016
+    },
+    {
+      "case": "T75 s+=10",
+      "epsilon_tau": 0.057,
+      "E_tau_direct": 0.0383778997047202,
+      "exact_joint_feasible": true,
+      "decision": "feasible",
+      "inner": [
+        0.6715406868517971,
+        0.7095406868517972
+      ],
+      "outer": [
+        0.6695406868517971,
+        0.7115406868517972
+      ],
+      "shear_status": "feasible",
+      "assurance": "empirical_screen",
+      "slip": 0.6905406868517971,
+      "predicted_E_tau": 0.03837805993888751
+    },
+    {
+      "case": "T75 s+=10",
+      "epsilon_tau": 0.059,
+      "E_tau_direct": 0.0383778997047202,
+      "exact_joint_feasible": true,
+      "decision": "feasible",
+      "inner": [
+        0.6715406868517971,
+        0.7095406868517972
+      ],
+      "outer": [
+        0.6695406868517971,
+        0.7115406868517972
+      ],
+      "shear_status": "feasible",
+      "assurance": "empirical_screen",
+      "slip": 0.6905406868517971,
+      "predicted_E_tau": 0.03837805993888751
+    },
+    {
+      "case": "T75 s+=10",
+      "epsilon_tau": 0.061,
+      "E_tau_direct": 0.0383778997047202,
+      "exact_joint_feasible": true,
+      "decision": "feasible",
+      "inner": [
+        0.6715406868517971,
+        0.7095406868517972
+      ],
+      "outer": [
+        0.6695406868517971,
+        0.7115406868517972
+      ],
+      "shear_status": "feasible",
+      "assurance": "empirical_screen",
+      "slip": 0.6905406868517971,
+      "predicted_E_tau": 0.03837805993888751
+    },
+    {
+      "case": "T75 s+=15",
+      "epsilon_tau": 0.057,
+      "E_tau_direct": 0.05897177994696553,
+      "exact_joint_feasible": false,
+      "decision": "infeasible",
+      "inner": [
+        0.9787536755075922,
+        1.016753675507592
+      ],
+      "outer": [
+        0.9767536755075922,
+        1.018753675507592
+      ],
+      "shear_status": "infeasible",
+      "assurance": "empirical_screen",
+      "slip": null,
+      "predicted_E_tau": 0.058974466139427105
+    },
+    {
+      "case": "T75 s+=15",
+      "epsilon_tau": 0.059,
+      "E_tau_direct": 0.05897177994696553,
+      "exact_joint_feasible": true,
+      "decision": "undetermined",
+      "inner": [
+        0.9787536755075922,
+        1.016753675507592
+      ],
+      "outer": [
+        0.9767536755075922,
+        1.018753675507592
+      ],
+      "shear_status": "undetermined",
+      "assurance": "empirical_screen",
+      "slip": null,
+      "predicted_E_tau": 0.058974466139427105
+    },
+    {
+      "case": "T75 s+=15",
+      "epsilon_tau": 0.061,
+      "E_tau_direct": 0.05897177994696553,
+      "exact_joint_feasible": true,
+      "decision": "feasible",
+      "inner": [
+        0.9787536755075922,
+        1.016753675507592
+      ],
+      "outer": [
+        0.9767536755075922,
+        1.018753675507592
+      ],
+      "shear_status": "feasible",
+      "assurance": "empirical_screen",
+      "slip": 0.9977536755075922,
+      "predicted_E_tau": 0.058974466139427105
+    },
+    {
+      "case": "triangular90",
+      "epsilon_tau": 0.057,
+      "E_tau_direct": 0.05185019134208184,
+      "exact_joint_feasible": true,
+      "decision": "feasible",
+      "inner": [
+        0.68476378598296,
+        0.72276378598296
+      ],
+      "outer": [
+        0.68276378598296,
+        0.72476378598296
+      ],
+      "shear_status": "feasible",
+      "assurance": "empirical_screen",
+      "slip": 0.70376378598296,
+      "predicted_E_tau": 0.05185034011170159
+    },
+    {
+      "case": "triangular90",
+      "epsilon_tau": 0.059,
+      "E_tau_direct": 0.05185019134208184,
+      "exact_joint_feasible": true,
+      "decision": "feasible",
+      "inner": [
+        0.68476378598296,
+        0.72276378598296
+      ],
+      "outer": [
+        0.68276378598296,
+        0.72476378598296
+      ],
+      "shear_status": "feasible",
+      "assurance": "empirical_screen",
+      "slip": 0.70376378598296,
+      "predicted_E_tau": 0.05185034011170159
+    },
+    {
+      "case": "triangular90",
+      "epsilon_tau": 0.061,
+      "E_tau_direct": 0.05185019134208184,
+      "exact_joint_feasible": true,
+      "decision": "feasible",
+      "inner": [
+        0.68476378598296,
+        0.72276378598296
+      ],
+      "outer": [
+        0.68276378598296,
+        0.72476378598296
+      ],
+      "shear_status": "feasible",
+      "assurance": "empirical_screen",
+      "slip": 0.70376378598296,
+      "predicted_E_tau": 0.05185034011170159
+    },
+    {
+      "case": "trapezoidal30",
+      "epsilon_tau": 0.057,
+      "E_tau_direct": 0.023204904052357027,
+      "exact_joint_feasible": true,
+      "decision": "feasible",
+      "inner": [
+        0.6570210037226509,
+        0.695021003722651
+      ],
+      "outer": [
+        0.6550210037226509,
+        0.697021003722651
+      ],
+      "shear_status": "feasible",
+      "assurance": "empirical_screen",
+      "slip": 0.676021003722651,
+      "predicted_E_tau": 0.02320472028774131
+    },
+    {
+      "case": "trapezoidal30",
+      "epsilon_tau": 0.059,
+      "E_tau_direct": 0.023204904052357027,
+      "exact_joint_feasible": true,
+      "decision": "feasible",
+      "inner": [
+        0.6570210037226509,
+        0.695021003722651
+      ],
+      "outer": [
+        0.6550210037226509,
+        0.697021003722651
+      ],
+      "shear_status": "feasible",
+      "assurance": "empirical_screen",
+      "slip": 0.676021003722651,
+      "predicted_E_tau": 0.02320472028774131
+    },
+    {
+      "case": "trapezoidal30",
+      "epsilon_tau": 0.061,
+      "E_tau_direct": 0.023204904052357027,
+      "exact_joint_feasible": true,
+      "decision": "feasible",
+      "inner": [
+        0.6570210037226509,
+        0.695021003722651
+      ],
+      "outer": [
+        0.6550210037226509,
+        0.697021003722651
+      ],
+      "shear_status": "feasible",
+      "assurance": "empirical_screen",
+      "slip": 0.676021003722651,
+      "predicted_E_tau": 0.02320472028774131
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "frozen_smooth_SA": {
+    "PCHIP_nut": {
+      "K_n": 0.253651149668704,
+      "K_g": 0.3027240266623691,
+      "critical_origin": 0.4792175177121129,
+      "root_residual": 9.159339953157541e-16
+    },
+    "linear_nut": {
+      "K_n": 0.25353590411936855,
+      "K_g": 0.3026276314553972,
+      "critical_origin": 0.4794083378415273,
+      "root_residual": 1.27675647831893e-15
+    }
+  },
+  "holdouts": {
+    "six_state_errors": {
+      "E_min": 4.2541633118564626e-05,
+      "m_near": 4.3958727841131306e-05,
+      "m_outer": 3.155733272475203e-07,
+      "shear": 2.686192461576198e-06,
+      "g": 4.396321710475881e-05
+    },
+    "upper_state_errors": {
+      "E_min": 8.056577818860156e-05,
+      "m_near": 5.334759415376311e-05,
+      "m_outer": 1.2198914230321378e-05,
+      "shear": 8.794482656601654e-06,
+      "g": 6.554650838408449e-05
+    },
+    "seven_state_max_errors": {
+      "E_min": 8.056577818860156e-05,
+      "m_near": 5.334759415376311e-05,
+      "m_outer": 1.2198914230321378e-05,
+      "shear": 8.794482656601654e-06,
+      "g": 6.554650838408449e-05
+    },
+    "threshold_example": {
+      "lambda": 1.75,
+      "mean_origin": 2.0,
+      "epsilon_outer": 0.02,
+      "epsilon_near": 0.63848,
+      "direct_minimum": 0.6385326162841433,
+      "PCHIP_minimum": 0.6384304329144835,
+      "direct": {
+        "decision": "infeasible",
+        "inner": null,
+        "outer": null,
+        "shear_status": "unused",
+        "assurance": "empirical_screen",
+        "slip": null,
+        "predicted_E_tau": 0.07331400042607529
+      },
+      "unbuffered": {
+        "decision": "feasible",
+        "inner": [
+          0.3464558560331363,
+          0.34652109259878205
+        ],
+        "outer": [
+          0.3464558560331363,
+          0.34652109259878205
+        ],
+        "shear_status": "unused",
+        "assurance": "empirical_screen",
+        "slip": 0.3464884743159592,
+        "predicted_E_tau": 0.07330520594341869
+      },
+      "buffered": {
+        "decision": "undetermined",
+        "inner": null,
+        "outer": [
+          0.3450284903248471,
+          0.34752109259878206
+        ],
+        "shear_status": "unused",
+        "assurance": "empirical_screen",
+        "slip": null,
+        "predicted_E_tau": 0.07330520594341869
+      }
+    }
+  }
+}

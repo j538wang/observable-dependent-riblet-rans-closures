@@ -1,0 +1,16 @@
+{
+  "scope": "Model-internal interpolation and retrospective velocity diagnostics; original KIT scores and DNS release unchanged.",
+  "training_origins_plus": [0, 0.25, 0.5, 0.75, 1, 1.25, 1.5, 2],
+  "interpolation": "PCHIP for E_min and each signed band mean separately, no extrapolation or data-dependent node changes.",
+  "heldout_triangle_pitches_plus": [2.5, 5, 10, 15],
+  "heldout_common_period_arms": [0, 1],
+  "outer_tolerance": 0.02,
+  "near_tolerances": [0.17, 0.20, 0.40, 0.55],
+  "nonnegative_slip": true,
+  "deployment": "Use the predicted feasible interval midpoint and verify against archived reference; report every false classification or tolerance violation.",
+  "illustrative_margins": {"E_min": 0.0005, "each_signed_mean": 0.001},
+  "critical_near_tolerance": 0.17,
+  "candidate_origin_sets": ["nominal EBC", "finite-wavenumber Stokes refit"],
+  "candidate_near_tolerances": [0.3, 0.47, 0.55],
+  "KIT": {"grids": [80, 160], "near_band_continuous": [5, 30], "outer_nodes_inclusive": [100, 150], "coordinate": "nominal smooth friction scale and common physical crest"}
+}

@@ -1,0 +1,129 @@
+{
+  "outer_velocity_tolerance": 0.002,
+  "near_and_shear_tolerances": [
+    [
+      0.5,
+      0.06
+    ],
+    [
+      0.25,
+      0.03
+    ],
+    [
+      0.003,
+      0.0005
+    ],
+    [
+      0.0004,
+      0.0001
+    ]
+  ],
+  "common_target_selections": {
+    "80": {
+      "triangular90": {
+        "selection": [
+          "E1",
+          "VO-SA",
+          "VO-SA",
+          "D"
+        ],
+        "VO_SA_margins": [
+          6.619391794983418e-06,
+          0.0002610361691306163,
+          0.00018966979617916362
+        ]
+      },
+      "trapezoidal30": {
+        "selection": [
+          "E1",
+          "E1",
+          "VO-SA",
+          "D"
+        ],
+        "VO_SA_margins": [
+          0.0011420290265312708,
+          4.2754222112013126e-05,
+          5.6631740800224244e-05
+        ]
+      }
+    },
+    "160": {
+      "triangular90": {
+        "selection": [
+          "E1",
+          "VO-SA",
+          "VO-SA",
+          "D"
+        ],
+        "VO_SA_margins": [
+          0.0015236674143585247,
+          0.0022943827701657404,
+          0.0004208215751430648
+        ]
+      },
+      "trapezoidal30": {
+        "selection": [
+          "E1",
+          "E1",
+          "VO-SA",
+          "D"
+        ],
+        "VO_SA_margins": [
+          0.0017867402326189464,
+          0.002521209670626311,
+          0.00043185687606576143
+        ]
+      }
+    }
+  },
+  "empirical_first_stage_160": {
+    "triangular90": {
+      "origin": 1.2308913903016576,
+      "E_min": 0.2999442715986315,
+      "E_min_empirical_lower": 0.2994442715986315,
+      "E_constrained": 0.4712319621613324,
+      "E_tau": 0.05185034011170159,
+      "selector": {
+        "decision": "infeasible",
+        "inner": null,
+        "outer": null,
+        "shear_status": "infeasible",
+        "assurance": "empirical_screen",
+        "slip": null,
+        "predicted_E_tau": 0.05185034011170159
+      }
+    },
+    "trapezoidal30": {
+      "origin": 0.5484065688889848,
+      "E_min": 0.1380949107613282,
+      "E_min_empirical_lower": 0.1375949107613282,
+      "E_constrained": 0.21661458442260229,
+      "E_tau": 0.02320472028774131,
+      "selector": {
+        "decision": "infeasible",
+        "inner": null,
+        "outer": null,
+        "shear_status": "infeasible",
+        "assurance": "empirical_screen",
+        "slip": null,
+        "predicted_E_tau": 0.02320472028774131
+      }
+    }
+  },
+  "library_domain_checks": {
+    "negative_origin": {
+      "decision": "not_applicable",
+      "reason": "negative_turbulence_origin",
+      "inner": null,
+      "outer": null,
+      "slip": null
+    },
+    "above_library": {
+      "decision": "undetermined",
+      "reason": "outside_library",
+      "inner": null,
+      "outer": null,
+      "slip": null
+    }
+  }
+}
